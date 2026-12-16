@@ -1,0 +1,3334 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>karaage53 特集「青い静寂を連れて、確かな音を鳴らす。」｜残響（ZANKYO）2026年12月号</title>
+<meta name="description" content="架空の独立系音楽誌「残響（ZANKYO）」2026年12月号特集。女性ボーカルのロックバンド・karaage53の軌跡、5人全員インタビュー、創作ノート、全40曲完全ガイド。">
+<meta property="og:title" content="karaage53 特集「青い静寂を連れて、確かな音を鳴らす。」｜残響（ZANKYO）">
+<meta property="og:description" content="女性ボーカル×スタジオミュージシャンあがりの4人が鳴らす音。全40曲レビューとロングインタビューで迫るkaraage53特集。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;900&family=Klee+One:wght@400;600&family=Shippori+Mincho:wght@500;700;800&family=Zen+Kaku+Gothic+New:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg: #0b101b;
+  --bg-soft: #101727;
+  --paper: #131c30;
+  --paper-elev: #18233b;
+  --ink: #eaf2fb;
+  --ink-soft: #b8c9df;
+  --mute: #7f95b2;
+  --line: rgba(130, 178, 232, 0.18);
+  --line-strong: rgba(130, 178, 232, 0.34);
+  --accent: #5bb5f0;
+  --accent-soft: rgba(91, 181, 240, 0.14);
+  --accent-glow: rgba(91, 181, 240, 0.28);
+
+  /* メンバー担当色 */
+  --c-imoko: #9cc5e8;
+  --c-petoru: #3ea8f4;
+  --c-janne: #a78bfa;
+  --c-myun: #2dd4bf;
+  --c-tonoi: #f43f5e;
+
+  --font-sans: "Zen Kaku Gothic New", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-serif: "Shippori Mincho", serif;
+  --font-num: "Inter", sans-serif;
+  --font-hand: "Klee One", cursive, sans-serif;
+
+  --radius: 12px;
+  --radius-sm: 8px;
+  --max-w: 1360px;
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--font-sans);
+  line-height: 1.85;
+  overflow-x: hidden;
+}
+
+body {
+  margin: 0;
+  background:
+    radial-gradient(900px 520px at 12% 8%, rgba(62, 168, 244, 0.12), transparent 70%),
+    radial-gradient(800px 600px at 88% 22%, rgba(167, 139, 250, 0.08), transparent 70%),
+    radial-gradient(1000px 700px at 50% 65%, rgba(45, 212, 191, 0.05), transparent 75%),
+    var(--bg);
+  color: var(--ink);
+  overflow-x: hidden;
+  counter-reset: chapter;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+a {
+  color: var(--accent);
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+/* 読了プログレスバー */
+.progress-bar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 3px;
+  width: 0%;
+  background: linear-gradient(90deg, var(--c-petoru), var(--accent), var(--c-janne));
+  z-index: 2000;
+  transition: width 0.08s linear;
+}
+
+/* ヘッダー */
+.site-header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1000;
+  background: rgba(11, 16, 27, 0.88);
+  backdrop-filter: blur(14px);
+  border-bottom: 1px solid var(--line);
+}
+
+.header-top {
+  max-width: var(--max-w);
+  margin: 0 auto;
+  padding: 10px 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.icon-btn {
+  background: transparent;
+  border: 1px solid var(--line);
+  color: var(--ink);
+  width: 38px;
+  height: 38px;
+  border-radius: var(--radius-sm);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: border-color 0.2s, background 0.2s;
+}
+
+.icon-btn:hover {
+  border-color: var(--accent);
+  background: var(--accent-soft);
+}
+
+.brand-mark {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.brand-mark img {
+  height: 30px;
+  width: auto;
+  filter: brightness(0) invert(1);
+}
+
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.sub-btn {
+  background: var(--accent);
+  color: #07101c;
+  font-weight: 700;
+  font-size: 13px;
+  padding: 8px 16px;
+  border-radius: var(--radius-sm);
+  border: none;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: opacity 0.2s, transform 0.2s;
+}
+
+.sub-btn:hover {
+  opacity: 0.9;
+  text-decoration: none;
+}
+
+.cat-bar {
+  border-top: 1px solid var(--line);
+  background: rgba(16, 23, 39, 0.72);
+}
+
+.cat-bar-inner {
+  max-width: var(--max-w);
+  margin: 0 auto;
+  padding: 0 24px;
+  display: flex;
+  gap: 24px;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+
+.cat-bar-inner::-webkit-scrollbar {
+  display: none;
+}
+
+.cat-bar a {
+  color: var(--mute);
+  font-size: 13px;
+  font-weight: 500;
+  padding: 9px 2px;
+  white-space: nowrap;
+  border-bottom: 2px solid transparent;
+}
+
+.cat-bar a.active {
+  color: var(--ink);
+  font-weight: 700;
+  border-bottom-color: var(--accent);
+}
+
+/* ハンバーガー引き出しメニュー */
+.drawer-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(4, 7, 13, 0.65);
+  z-index: 1500;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.25s;
+}
+
+.drawer-backdrop.open {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.drawer {
+  position: fixed;
+  top: 0;
+  left: 0;
+  bottom: 0;
+  width: min(320px, 86vw);
+  background: var(--bg-soft);
+  border-right: 1px solid var(--line-strong);
+  z-index: 1600;
+  padding: 28px 24px;
+  transform: translateX(-100%);
+  transition: transform 0.28s ease;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.drawer.open {
+  transform: translateX(0);
+}
+
+.drawer-close {
+  align-self: flex-end;
+  background: transparent;
+  border: 1px solid var(--line);
+  color: var(--ink);
+  width: 34px;
+  height: 34px;
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+}
+
+.drawer-tagline {
+  font-family: var(--font-serif);
+  font-size: 15px;
+  color: var(--ink-soft);
+  padding-bottom: 16px;
+  border-bottom: 1px solid var(--line);
+  margin: 0;
+}
+
+.drawer-nav {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.drawer-nav a {
+  display: block;
+  padding: 8px 10px;
+  border-radius: var(--radius-sm);
+  color: var(--ink);
+  font-weight: 500;
+}
+
+.drawer-nav a:hover {
+  background: var(--accent-soft);
+  text-decoration: none;
+}
+
+/* メインコンテナ */
+.page-wrap {
+  max-width: var(--max-w);
+  margin: 0 auto;
+  padding: 122px 24px 80px;
+}
+
+.breadcrumb {
+  font-size: 13px;
+  color: var(--mute);
+  margin-bottom: 28px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+}
+
+.breadcrumb a {
+  color: var(--mute);
+}
+
+/* ヒーロー */
+.hero {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  gap: 36px;
+  align-items: center;
+  padding-bottom: 64px;
+  border-bottom: 1px solid var(--line);
+}
+
+.hero-media {
+  grid-column: span 5;
+}
+
+.hero-figure {
+  margin: 0;
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  overflow: hidden;
+  box-shadow: 0 24px 60px rgba(3, 8, 18, 0.55);
+}
+
+.hero-figure img {
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+}
+
+.figcaption {
+  font-size: 12px;
+  color: var(--mute);
+  padding: 10px 14px;
+  border-top: 1px solid var(--line);
+  background: rgba(11, 16, 27, 0.45);
+}
+
+.hero-body {
+  grid-column: span 7;
+}
+
+.issue-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  color: var(--accent);
+  background: var(--accent-soft);
+  border: 1px solid var(--line-strong);
+  padding: 6px 14px;
+  border-radius: var(--radius-sm);
+  margin-bottom: 20px;
+}
+
+.hero-artist {
+  font-family: var(--font-num);
+  font-size: clamp(14px, 1.4vw, 18px);
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--ink-soft);
+  margin: 0 0 10px;
+}
+
+.hero-title {
+  font-family: var(--font-serif);
+  font-size: clamp(32px, 4.3vw, 56px);
+  font-weight: 800;
+  line-height: 1.28;
+  margin: 0 0 20px;
+  letter-spacing: 0.01em;
+}
+
+.hero-title .em {
+  color: var(--accent);
+  text-shadow: 0 0 28px var(--accent-glow);
+}
+
+.hero-lead-short {
+  font-size: 16px;
+  color: var(--ink-soft);
+  margin: 0 0 20px;
+  max-width: 58ch;
+}
+
+.hero-meta {
+  font-size: 13px;
+  color: var(--mute);
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-bottom: 22px;
+}
+
+.tag-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 22px;
+}
+
+.tag-chip {
+  font-size: 12px;
+  color: var(--ink-soft);
+  background: var(--paper);
+  border: 1px solid var(--line);
+  padding: 4px 12px;
+  border-radius: 999px;
+}
+
+.share-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: center;
+}
+
+.share-btn {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  color: var(--ink);
+  font-size: 12px;
+  font-weight: 600;
+  padding: 8px 14px;
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+  transition: border-color 0.2s, background 0.2s;
+}
+
+.share-btn:hover {
+  border-color: var(--accent);
+  background: var(--accent-soft);
+}
+
+.copy-toast {
+  font-size: 12px;
+  color: var(--c-myun);
+  opacity: 0;
+  transition: opacity 0.2s;
+}
+
+.copy-toast.show {
+  opacity: 1;
+}
+
+/* 目次「この特集」 */
+.toc-box {
+  margin: 48px 0 0;
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 28px 32px;
+}
+
+.toc-title {
+  font-family: var(--font-serif);
+  font-size: 18px;
+  margin: 0 0 18px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.toc-title::after {
+  content: "";
+  flex: 1;
+  height: 1px;
+  background: var(--line);
+}
+
+.toc-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 10px 18px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.toc-grid a {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  font-size: 14px;
+  color: var(--ink-soft);
+  padding: 6px 8px;
+  border-radius: var(--radius-sm);
+  transition: background 0.2s, color 0.2s;
+}
+
+.toc-grid a:hover {
+  background: var(--accent-soft);
+  color: var(--ink);
+  text-decoration: none;
+}
+
+.toc-num {
+  font-family: var(--font-num);
+  font-weight: 900;
+  font-size: 13px;
+  color: var(--accent);
+}
+
+/* リード文 */
+.lead-section {
+  max-width: 820px;
+  margin: 80px auto 0;
+  padding: 36px 40px;
+  background: linear-gradient(145deg, rgba(19, 28, 48, 0.92), rgba(16, 23, 39, 0.72));
+  border: 1px solid var(--line);
+  border-left: 4px solid var(--accent);
+  border-radius: var(--radius);
+  font-size: 16.5px;
+  line-height: 2;
+  color: var(--ink);
+}
+
+.lead-section p {
+  margin: 0 0 1em;
+}
+
+.lead-section p:last-child {
+  margin-bottom: 0;
+}
+
+/* 章の共通ヘッダー */
+.chapter {
+  margin-top: 110px;
+  padding-top: 20px;
+  scroll-margin-top: 120px;
+  counter-increment: chapter;
+}
+
+.chapter-head {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 8px 24px;
+  align-items: end;
+  padding-bottom: 24px;
+  margin-bottom: 36px;
+  border-bottom: 1px solid var(--line);
+}
+
+.chapter-head::before {
+  content: counter(chapter, decimal-leading-zero);
+  font-family: var(--font-num);
+  font-weight: 900;
+  font-size: clamp(56px, 7vw, 112px);
+  line-height: 0.9;
+  color: var(--accent);
+  grid-row: 1 / 4;
+  letter-spacing: -0.04em;
+}
+
+.chapter-kicker {
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--mute);
+}
+
+.chapter-title {
+  font-family: var(--font-serif);
+  font-size: clamp(24px, 3vw, 38px);
+  font-weight: 700;
+  line-height: 1.3;
+  margin: 0;
+}
+
+.chapter-sub {
+  margin: 4px 0 0;
+  color: var(--ink-soft);
+  font-size: 15px;
+}
+
+/* 歌詞の引用（章間） */
+.lyric-interlude {
+  margin: 96px auto;
+  max-width: 880px;
+  padding: 28px 34px;
+  position: relative;
+  border-radius: var(--radius);
+  background: rgba(19, 28, 48, 0.55);
+  border: 1px solid var(--line);
+}
+
+.lyric-interlude.left {
+  margin-left: 0;
+  margin-right: auto;
+  text-align: left;
+  border-left: 3px solid var(--accent);
+}
+
+.lyric-interlude.right {
+  margin-left: auto;
+  margin-right: 0;
+  text-align: right;
+  border-right: 3px solid var(--accent);
+}
+
+.lyric-quote-mark {
+  font-family: var(--font-serif);
+  font-size: 46px;
+  line-height: 1;
+  color: var(--accent);
+  opacity: 0.75;
+  display: block;
+  margin-bottom: 6px;
+}
+
+.lyric-text {
+  font-family: var(--font-serif);
+  font-size: clamp(18px, 2.2vw, 24px);
+  font-weight: 700;
+  line-height: 1.75;
+  margin: 0 0 12px;
+  color: var(--ink);
+}
+
+.lyric-source {
+  font-size: 13px;
+  color: var(--mute);
+  margin: 0;
+}
+
+/* 01 ヒストリー */
+.history-grid {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  gap: 32px;
+  align-items: start;
+}
+
+.history-text {
+  grid-column: span 6;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.episode-card {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 22px 24px;
+}
+
+.episode-card h3 {
+  font-family: var(--font-serif);
+  font-size: 18px;
+  margin: 0 0 8px;
+  color: var(--accent);
+}
+
+.episode-card p {
+  margin: 0;
+  font-size: 15px;
+  color: var(--ink-soft);
+}
+
+.history-photo {
+  grid-column: span 6;
+  margin: 0;
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  overflow: hidden;
+  position: sticky;
+  top: 110px;
+}
+
+/* 02 メンバーの素顔 */
+.members-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.member-card {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-top: 4px solid var(--m-color, var(--accent));
+  border-radius: var(--radius);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.member-photo {
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  object-position: center top;
+}
+
+.member-body {
+  padding: 20px 22px 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  flex: 1;
+}
+
+.member-pill {
+  display: inline-block;
+  align-self: flex-start;
+  font-size: 12px;
+  font-weight: 700;
+  padding: 3px 10px;
+  border-radius: 999px;
+  background: var(--m-color, var(--accent));
+  color: #07101c;
+}
+
+.member-name {
+  font-family: var(--font-serif);
+  font-size: 22px;
+  font-weight: 700;
+  margin: 0;
+}
+
+.member-reading {
+  font-size: 13px;
+  font-weight: 400;
+  color: var(--mute);
+  margin-left: 8px;
+}
+
+.member-desc {
+  font-size: 14px;
+  color: var(--ink-soft);
+  margin: 0;
+}
+
+.member-quote {
+  margin-top: auto;
+  padding: 12px 14px;
+  border-radius: var(--radius-sm);
+  background: rgba(11, 16, 27, 0.55);
+  border-left: 3px solid var(--m-color, var(--accent));
+  font-size: 13.5px;
+  color: var(--ink);
+}
+
+/* 担当色バッジ（共通） */
+.name-pill {
+  display: inline-block;
+  font-size: 12px;
+  font-weight: 700;
+  padding: 2px 10px;
+  border-radius: 999px;
+  color: #07101c;
+  vertical-align: middle;
+}
+
+.bg-imoko { background: var(--c-imoko); }
+.bg-petoru { background: var(--c-petoru); }
+.bg-janne { background: var(--c-janne); }
+.bg-myun { background: var(--c-myun); }
+.bg-tonoi { background: var(--c-tonoi); color: #ffffff; }
+
+/* 03 音楽的ルーツ */
+.roots-list {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.roots-row {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 22px 24px;
+  display: grid;
+  grid-template-columns: 180px 1fr;
+  gap: 20px;
+  align-items: center;
+}
+
+.roots-who {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.roots-cards {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  gap: 14px;
+  align-items: center;
+}
+
+.disc-card {
+  background: var(--bg-soft);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-sm);
+  padding: 14px 16px;
+}
+
+.disc-era {
+  font-size: 11px;
+  color: var(--mute);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.disc-title {
+  font-family: var(--font-serif);
+  font-size: 16px;
+  font-weight: 700;
+  margin: 4px 0 2px;
+}
+
+.disc-artist {
+  font-size: 13px;
+  color: var(--ink-soft);
+}
+
+.roots-arrow {
+  font-family: var(--font-num);
+  font-size: 22px;
+  color: var(--accent);
+  font-weight: 700;
+}
+
+.roots-reason {
+  grid-column: 2;
+  font-size: 14px;
+  color: var(--ink-soft);
+  margin: 0;
+}
+
+.note-line {
+  font-size: 12.5px;
+  color: var(--mute);
+  margin-top: 14px;
+}
+
+/* 04 インタビュー */
+.interview-wrap {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  gap: 32px;
+}
+
+.interview-body {
+  grid-column: span 8;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.iv-q {
+  font-family: var(--font-serif);
+  font-size: 17px;
+  font-weight: 700;
+  color: var(--accent);
+  margin: 16px 0 4px;
+  padding-top: 14px;
+  border-top: 1px dashed var(--line);
+}
+
+.iv-q:first-child {
+  margin-top: 0;
+  padding-top: 0;
+  border-top: none;
+}
+
+.iv-a {
+  margin: 0;
+  font-size: 15.5px;
+  color: var(--ink-soft);
+}
+
+.iv-a .name-pill {
+  margin-right: 8px;
+}
+
+.pull-quote {
+  margin: 24px 0;
+  padding: 24px 28px;
+  background: var(--paper-elev);
+  border: 1px solid var(--line-strong);
+  border-left: 4px solid var(--accent);
+  border-radius: var(--radius);
+  font-family: var(--font-serif);
+  font-size: clamp(18px, 2vw, 22px);
+  font-weight: 700;
+  line-height: 1.65;
+  color: var(--ink);
+}
+
+.interview-side {
+  grid-column: span 4;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.side-photo {
+  margin: 0;
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  overflow: hidden;
+  position: sticky;
+  top: 110px;
+}
+
+/* 05 創作ノート */
+.notes-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 28px;
+}
+
+.notebook-card {
+  background: #172238;
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius);
+  padding: 26px 26px 22px;
+  position: relative;
+  box-shadow: 0 18px 40px rgba(3, 8, 18, 0.45);
+  background-image: repeating-linear-gradient(
+    transparent,
+    transparent 31px,
+    rgba(91, 181, 240, 0.11) 31px,
+    rgba(91, 181, 240, 0.11) 32px
+  );
+}
+
+.notebook-card.tilt-l { transform: rotate(-0.8deg); }
+.notebook-card.tilt-r { transform: rotate(0.7deg); }
+
+.notebook-pin {
+  position: absolute;
+  top: -10px;
+  left: 28px;
+  width: 56px;
+  height: 18px;
+  background: rgba(91, 181, 240, 0.35);
+  border: 1px solid var(--accent);
+  border-radius: 4px;
+  transform: rotate(-3deg);
+}
+
+.notebook-song {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--accent);
+  margin-bottom: 10px;
+}
+
+.notebook-hand {
+  font-family: var(--font-hand);
+  font-size: 16px;
+  line-height: 32px;
+  color: var(--ink);
+  margin: 0 0 12px;
+}
+
+.notebook-hand del {
+  color: var(--mute);
+  text-decoration-color: var(--c-tonoi);
+  text-decoration-thickness: 2px;
+}
+
+.notebook-margin {
+  font-family: var(--font-hand);
+  font-size: 13.5px;
+  color: #7dd3fc;
+  background: rgba(11, 16, 27, 0.55);
+  border-left: 3px solid #7dd3fc;
+  padding: 8px 12px;
+  border-radius: 6px;
+  margin-bottom: 10px;
+}
+
+.notebook-cap {
+  font-size: 12.5px;
+  color: var(--mute);
+  margin: 0;
+}
+
+/* 06 作風の地図 */
+.map-panel {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 28px;
+}
+
+.map-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin-bottom: 22px;
+  font-size: 13px;
+}
+
+.legend-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  color: var(--ink-soft);
+}
+
+.legend-dot {
+  width: 11px;
+  height: 11px;
+  border-radius: 50%;
+}
+
+.map-eras {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.era-col {
+  background: var(--bg-soft);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-sm);
+  padding: 16px;
+}
+
+.era-col h4 {
+  font-family: var(--font-num);
+  font-size: 13px;
+  color: var(--accent);
+  margin: 0 0 10px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid var(--line);
+}
+
+.era-tracks {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.era-tracks li {
+  font-size: 12.5px;
+  color: var(--ink-soft);
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  line-height: 1.45;
+}
+
+.era-tracks .dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.c-rock { background: #3ea8f4; }
+.c-electro { background: #a78bfa; }
+.c-ballad { background: #9cc5e8; }
+.c-ska { background: #2dd4bf; }
+.c-cover { background: #f59e0b; }
+
+/* 07 論考（2段組） */
+.essay-cols {
+  column-count: 2;
+  column-gap: 44px;
+  font-size: 15.5px;
+  line-height: 1.95;
+  color: var(--ink-soft);
+}
+
+.essay-cols p {
+  margin: 0 0 1.2em;
+}
+
+.essay-cols h3 {
+  font-family: var(--font-serif);
+  font-size: 20px;
+  color: var(--ink);
+  margin: 1.5em 0 0.6em;
+  break-after: avoid;
+}
+
+.essay-byline {
+  font-size: 13px;
+  color: var(--mute);
+  margin-bottom: 20px;
+}
+
+/* 08 アルバム・連作 */
+.series-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.series-card {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 22px;
+}
+
+.series-tag {
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--accent);
+  letter-spacing: 0.08em;
+}
+
+.series-card h3 {
+  font-family: var(--font-serif);
+  font-size: 19px;
+  margin: 6px 0 10px;
+}
+
+.series-card p {
+  font-size: 14px;
+  color: var(--ink-soft);
+  margin: 0 0 12px;
+}
+
+.series-songs {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.series-songs li {
+  font-size: 12px;
+  background: var(--bg-soft);
+  border: 1px solid var(--line);
+  padding: 3px 9px;
+  border-radius: 6px;
+}
+
+/* 09 キーワード辞典 */
+.kw-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.kw-card {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 22px;
+}
+
+.kw-word {
+  font-family: var(--font-serif);
+  font-size: 22px;
+  font-weight: 700;
+  margin: 0;
+  color: var(--ink);
+}
+
+.kw-read {
+  font-size: 12px;
+  color: var(--accent);
+  display: block;
+  margin-bottom: 10px;
+}
+
+.kw-songs {
+  font-size: 12px;
+  color: var(--mute);
+  margin: 0 0 10px;
+}
+
+.kw-desc {
+  font-size: 14px;
+  color: var(--ink-soft);
+  margin: 0;
+}
+
+/* 10 音の解剖 */
+.anatomy-cards {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+  margin-bottom: 36px;
+}
+
+.anatomy-card {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-top: 3px solid var(--m-color, var(--accent));
+  border-radius: var(--radius);
+  padding: 20px;
+}
+
+.anatomy-role {
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--m-color, var(--accent));
+  margin: 8px 0 4px;
+}
+
+.anatomy-text {
+  font-size: 13.5px;
+  color: var(--ink-soft);
+  margin: 0 0 14px;
+}
+
+.meter-row {
+  display: grid;
+  grid-template-columns: 74px 1fr 34px;
+  align-items: center;
+  gap: 8px;
+  font-size: 12px;
+  margin-bottom: 6px;
+}
+
+.meter-track {
+  height: 7px;
+  background: rgba(255, 255, 255, 0.08);
+  border-radius: 999px;
+  overflow: hidden;
+}
+
+.meter-fill {
+  height: 100%;
+  background: var(--m-color, var(--accent));
+  border-radius: 999px;
+}
+
+/* 楽器の出入り図 */
+.lane-box {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 24px;
+  margin-bottom: 36px;
+  overflow-x: auto;
+}
+
+.lane-title {
+  font-family: var(--font-serif);
+  font-size: 19px;
+  margin: 0 0 6px;
+}
+
+.lane-sub {
+  font-size: 13px;
+  color: var(--mute);
+  margin: 0 0 18px;
+}
+
+.lane-grid {
+  min-width: 720px;
+  display: grid;
+  grid-template-columns: 110px repeat(7, 1fr);
+  gap: 6px;
+  align-items: center;
+}
+
+.lane-head {
+  font-size: 11.5px;
+  color: var(--mute);
+  text-align: center;
+  padding-bottom: 6px;
+  border-bottom: 1px solid var(--line);
+}
+
+.lane-label {
+  font-size: 12.5px;
+  font-weight: 700;
+}
+
+.lane-cell {
+  height: 24px;
+  border-radius: 4px;
+  background: rgba(255, 255, 255, 0.03);
+}
+
+.lane-cell.high {
+  background: var(--m-color, var(--accent));
+  opacity: 0.92;
+}
+
+.lane-cell.low {
+  background: var(--m-color, var(--accent));
+  opacity: 0.34;
+}
+
+.lane-cell.spot {
+  outline: 2px solid #ffffff;
+  box-shadow: 0 0 14px var(--accent-glow);
+}
+
+/* BPM・キー表 */
+.table-wrap {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  overflow-x: auto;
+}
+
+.spec-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+  min-width: 640px;
+}
+
+.spec-table th, .spec-table td {
+  padding: 10px 14px;
+  border-bottom: 1px solid var(--line);
+  text-align: left;
+}
+
+.spec-table th {
+  background: var(--bg-soft);
+  color: var(--ink-soft);
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.spec-table tr:hover td {
+  background: rgba(91, 181, 240, 0.05);
+}
+
+/* 11 全曲ガイド */
+.filter-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 24px;
+}
+
+.filter-btn {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  color: var(--ink-soft);
+  font-size: 13px;
+  padding: 7px 14px;
+  border-radius: 999px;
+  cursor: pointer;
+}
+
+.filter-btn.active {
+  background: var(--accent);
+  color: #07101c;
+  border-color: var(--accent);
+  font-weight: 700;
+}
+
+.songs-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.song-card {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.song-top {
+  display: grid;
+  grid-template-columns: 96px 1fr;
+  gap: 16px;
+  align-items: start;
+}
+
+.song-cover {
+  width: 96px;
+  height: 96px;
+  object-fit: cover;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--line);
+}
+
+.song-num {
+  font-family: var(--font-num);
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--accent);
+}
+
+.song-title {
+  font-family: var(--font-serif);
+  font-size: 19px;
+  font-weight: 700;
+  margin: 2px 0 6px;
+  line-height: 1.35;
+}
+
+.song-meta {
+  font-size: 12px;
+  color: var(--mute);
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.song-review {
+  font-size: 14px;
+  color: var(--ink-soft);
+  margin: 0;
+}
+
+.song-lyric {
+  font-family: var(--font-serif);
+  font-size: 13.5px;
+  color: var(--ink);
+  background: rgba(11, 16, 27, 0.52);
+  border-left: 3px solid var(--accent);
+  padding: 10px 14px;
+  border-radius: 6px;
+  margin: 0;
+}
+
+.song-comments {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 6px;
+  font-size: 12.5px;
+  color: var(--ink-soft);
+  padding-top: 10px;
+  border-top: 1px dashed var(--line);
+}
+
+.song-comments div {
+  line-height: 1.5;
+}
+
+.yt-box {
+  margin-top: 4px;
+}
+
+.yt-load-btn {
+  width: 100%;
+  background: rgba(91, 181, 240, 0.12);
+  border: 1px solid var(--line-strong);
+  color: var(--ink);
+  font-size: 13px;
+  font-weight: 600;
+  padding: 10px 14px;
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+.yt-load-btn:hover {
+  background: rgba(91, 181, 240, 0.22);
+}
+
+.yt-frame {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border: none;
+  border-radius: var(--radius-sm);
+}
+
+/* 12 年表 */
+.timeline-grid {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  gap: 32px;
+  align-items: start;
+}
+
+.timeline-list {
+  grid-column: span 7;
+  border-left: 2px solid var(--line-strong);
+  padding-left: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.tl-item {
+  position: relative;
+}
+
+.tl-item::before {
+  content: "";
+  position: absolute;
+  left: -31px;
+  top: 6px;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: var(--accent);
+  box-shadow: 0 0 12px var(--accent);
+}
+
+.tl-year {
+  font-family: var(--font-num);
+  font-weight: 900;
+  font-size: 18px;
+  color: var(--accent);
+  margin-bottom: 6px;
+}
+
+.tl-item p {
+  margin: 0 0 6px;
+  font-size: 14.5px;
+  color: var(--ink-soft);
+}
+
+.timeline-photo {
+  grid-column: span 5;
+  margin: 0;
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  overflow: hidden;
+}
+
+/* 編集後記 & 関連記事 */
+.postscript {
+  margin-top: 100px;
+  padding: 34px 38px;
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+}
+
+.postscript h2 {
+  font-family: var(--font-serif);
+  font-size: 22px;
+  margin: 0 0 14px;
+}
+
+.postscript p {
+  font-size: 15px;
+  color: var(--ink-soft);
+  margin: 0 0 20px;
+}
+
+.full-logo {
+  height: 44px;
+  width: auto;
+  filter: brightness(0) invert(1);
+}
+
+.related-section {
+  margin-top: 72px;
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  gap: 32px;
+}
+
+.related-col {
+  grid-column: span 8;
+}
+
+.ranking-col {
+  grid-column: span 4;
+}
+
+.sub-heading {
+  font-family: var(--font-serif);
+  font-size: 20px;
+  margin: 0 0 18px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid var(--line);
+}
+
+.related-cards {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.rel-card {
+  display: block;
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 18px;
+  color: var(--ink);
+}
+
+.rel-card:hover {
+  border-color: var(--accent);
+  text-decoration: none;
+}
+
+.rel-cat {
+  font-size: 11px;
+  color: var(--accent);
+  font-weight: 700;
+}
+
+.rel-card h4 {
+  font-family: var(--font-serif);
+  font-size: 16px;
+  margin: 6px 0 6px;
+}
+
+.rel-card p {
+  font-size: 13px;
+  color: var(--mute);
+  margin: 0;
+}
+
+.ranking-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+}
+
+.ranking-list li {
+  border-bottom: 1px solid var(--line);
+}
+
+.ranking-list li:last-child {
+  border-bottom: none;
+}
+
+.ranking-list a {
+  display: flex;
+  gap: 14px;
+  align-items: baseline;
+  padding: 13px 16px;
+  color: var(--ink-soft);
+  font-size: 14px;
+}
+
+.rank-num {
+  font-family: var(--font-num);
+  font-weight: 900;
+  font-size: 16px;
+  color: var(--accent);
+}
+
+/* フッター */
+.site-footer {
+  margin-top: 80px;
+  padding: 36px 24px 54px;
+  border-top: 1px solid var(--line);
+  text-align: center;
+  color: var(--mute);
+  font-size: 13px;
+}
+
+/* レスポンシブ */
+@media (max-width: 1100px) {
+  .hero {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+  .hero-media, .hero-body {
+    grid-column: 1 / -1;
+    min-width: 0;
+  }
+  .toc-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .history-text, .history-photo,
+  .interview-body, .interview-side,
+  .timeline-list, .timeline-photo,
+  .related-col, .ranking-col {
+    grid-column: span 12;
+  }
+  .history-photo, .side-photo {
+    position: static;
+  }
+  .members-grid, .anatomy-cards, .series-grid, .kw-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .map-eras {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .essay-cols {
+    column-count: 1;
+  }
+  .roots-row {
+    grid-template-columns: 1fr;
+  }
+  .roots-reason {
+    grid-column: 1;
+  }
+}
+
+@media (max-width: 760px) {
+  .page-wrap {
+    padding: 112px 16px 60px;
+  }
+  .lead-section {
+    padding: 24px 20px;
+  }
+  .chapter {
+    margin-top: 76px;
+  }
+  .chapter-head {
+    grid-template-columns: 1fr;
+  }
+  .chapter-head::before {
+    grid-row: auto;
+  }
+  .toc-grid, .members-grid, .notes-grid, .map-eras,
+  .series-grid, .kw-grid, .anatomy-cards, .songs-grid, .related-cards {
+    grid-template-columns: 1fr;
+  }
+  .roots-cards {
+    grid-template-columns: 1fr;
+  }
+  .roots-arrow {
+    transform: rotate(90deg);
+    justify-self: center;
+  }
+  .notebook-card.tilt-l, .notebook-card.tilt-r {
+    transform: none;
+  }
+  .song-top {
+    grid-template-columns: 76px 1fr;
+  }
+  .song-cover {
+    width: 76px;
+    height: 76px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+</style>
+</head>
+<body>
+<div class="progress-bar" id="progressBar"></div>
+
+<!-- ヘッダー -->
+<header class="site-header">
+  <div class="header-top">
+    <button class="icon-btn" id="menuOpenBtn" aria-label="メニューを開く">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+    </button>
+    <a href="#" class="brand-mark" aria-label="残響 トップ">
+      <img src="img/logo_mark.png" alt="残響（ZANKYO）マーク">
+    </a>
+    <div class="header-actions">
+      <button class="icon-btn" aria-label="サイト内検索" onclick="document.getElementById('songSearchBox')?.focus()">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+      </button>
+      <a href="#" class="sub-btn">定期購読</a>
+    </div>
+  </div>
+  <nav class="cat-bar" aria-label="カテゴリ">
+    <div class="cat-bar-inner">
+      <a href="#" class="active">特集</a>
+      <a href="#">インタビュー</a>
+      <a href="#">ライブレポート</a>
+      <a href="#">レビュー</a>
+      <a href="#">連載</a>
+      <a href="#">ニュース</a>
+      <a href="#">最新号</a>
+    </div>
+  </nav>
+</header>
+
+<div class="drawer-backdrop" id="drawerBackdrop"></div>
+<aside class="drawer" id="drawer" aria-label="メニュー">
+  <button class="drawer-close" id="menuCloseBtn" aria-label="閉じる">✕</button>
+  <p class="drawer-tagline">今、鳴っている音楽を。<br>月刊「残響」毎月24日発売</p>
+  <ul class="drawer-nav">
+    <li><a href="#">特集</a></li>
+    <li><a href="#">インタビュー</a></li>
+    <li><a href="#">ライブレポート</a></li>
+    <li><a href="#">レビュー</a></li>
+    <li><a href="#">連載</a></li>
+    <li><a href="#">ニュース</a></li>
+    <li><a href="#">最新号</a></li>
+  </ul>
+</aside>
+
+<main class="page-wrap">
+  <nav class="breadcrumb" aria-label="パンくずリスト">
+    <a href="#">トップ</a><span>›</span><a href="#">特集</a><span>›</span><span>karaage53</span>
+  </nav>
+
+  <!-- ヒーロー -->
+  <section class="hero">
+    <div class="hero-media">
+      <figure class="hero-figure">
+        <img src="img/hero.jpg" alt="ステージ上で水色のストラトキャスターを構えるペトルと黒いレスポールを弾く妹子">
+        <figcaption class="figcaption">ステージ上のペトル（左）と妹子（右）</figcaption>
+      </figure>
+    </div>
+    <div class="hero-body">
+      <span class="issue-badge">2026年12月号　特集</span>
+      <p class="hero-artist">karaage53（からあげごーさん）</p>
+      <h1 class="hero-title">青い静寂を連れて、<br>確かな<span class="em">音</span>を鳴らす。</h1>
+      <p class="hero-lead-short">御茶ノ水の楽器店での偶然から始まった5人組バンド、karaage53。元OLのボーカリスト・妹子とスタジオミュージシャンあがりの4人が紡ぐ、配信発ロックの現在地。</p>
+      <div class="hero-meta">
+        <span>掲載日時：2026年12月15日</span>
+        <span>取材・文＝残響編集部</span>
+      </div>
+      <div class="tag-row">
+        <span class="tag-chip">#karaage53</span>
+        <span class="tag-chip">#残響</span>
+        <span class="tag-chip">#青すぎる空</span>
+        <span class="tag-chip">#妹子</span>
+      </div>
+      <div class="share-row">
+        <button class="share-btn" onclick="shareTo('x')">Xで共有</button>
+        <button class="share-btn" onclick="shareTo('fb')">Facebook</button>
+        <button class="share-btn" onclick="shareTo('line')">LINE</button>
+        <button class="share-btn" id="copyLinkBtn">リンクをコピー</button>
+        <span class="copy-toast" id="copyToast">URLをコピーしました</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- 目次 -->
+  <nav class="toc-box" aria-label="この特集の目次">
+    <h2 class="toc-title">この特集</h2>
+    <ul class="toc-grid">
+      <li><a href="#ch01"><span class="toc-num">01</span>ヒストリー</a></li>
+      <li><a href="#ch02"><span class="toc-num">02</span>メンバーの素顔</a></li>
+      <li><a href="#ch03"><span class="toc-num">03</span>音楽的ルーツ</a></li>
+      <li><a href="#ch04"><span class="toc-num">04</span>全員インタビュー</a></li>
+      <li><a href="#ch05"><span class="toc-num">05</span>創作ノート</a></li>
+      <li><a href="#ch06"><span class="toc-num">06</span>作風の地図</a></li>
+      <li><a href="#ch07"><span class="toc-num">07</span>論考</a></li>
+      <li><a href="#ch08"><span class="toc-num">08</span>連作と配信活動</a></li>
+      <li><a href="#ch09"><span class="toc-num">09</span>6つのキーワード</a></li>
+      <li><a href="#ch10"><span class="toc-num">10</span>音の解剖</a></li>
+      <li><a href="#ch11"><span class="toc-num">11</span>全40曲ガイド</a></li>
+      <li><a href="#ch12"><span class="toc-num">12</span>年表</a></li>
+    </ul>
+  </nav>
+
+  <!-- リード -->
+  <section class="lead-section">
+    <p>karaage53（からあげごーさん）の音を聴いていると、都会の夜明け前に吹き抜ける少し冷たい風のような、透明な手触りがある。2024年春頃から活動を開始した5人組は、ボーカルの妹子（いもこ）を中心に、ペトル（Gt）、じゃんぬ（Key）、ミュン（Ba）、トノイ（Dr）というスタジオミュージシャンあがりの4人が脇を固める異色のロックバンドだ。</p>
+    <p>アルバムはまだ一枚も出していない。発表の場は配信が中心で、SunoやYouTube、TikTok、カクヨムなど複数のメディアを横断しながら物語と楽曲を積み重ねてきた。2026年10月に公開された「青すぎる空」は2ヶ月で37k再生を記録し、ストリートライブから始まった歩みはいま、1,000人規模の会場でワンマンを張る地点まで届いている。</p>
+    <p>なぜこれほど多様なジャンルを鳴らしながら、ひとつの「優しさ」と「切実さ」に着地するのか。5人全員へのロングインタビューと全40曲の徹底ガイドから、その核心に迫る。</p>
+  </section>
+
+  <!-- 01 ヒストリー -->
+  <section class="chapter" id="ch01">
+    <div class="chapter-head">
+      <span class="chapter-kicker">History</span>
+      <h2 class="chapter-title">ヒストリー：御茶ノ水の試奏室から、1,000人の客席へ</h2>
+      <p class="chapter-sub">バラバラの現場にいた5人が、ひとつの音に辿り着くまで</p>
+    </div>
+    <div class="history-grid">
+      <div class="history-text">
+        <div class="episode-card">
+          <h3>1. 揃っていた「スーパーバンド」の器</h3>
+          <p>プロデューサーのkaraageは、事務所に所属する腕の立つ若手スタジオミュージシャンを集め、新たなバンドの構想を練っていた。元裏方から転身した司令塔・じゃんぬ、天才的グルーヴを持つ最年少ベーシスト・ミュン、そして伝説的バンド「LTT」の解散後に心を閉ざしスタジオワークに専念していたドラマー・トノイ。さらに高校時代からプロを目指しスタジオで腕を磨いていたギタリスト・ペトル。だが、最後に残ったピースは「ボーカリスト」だった。</p>
+        </div>
+        <div class="episode-card">
+          <h3>2. 御茶ノ水の楽器店で鳴った弾き語り</h3>
+          <p>転機は思いがけない場所から訪れた。当時OLをしていた妹子が、御茶ノ水の楽器店でギターを試奏しながら小さく歌っていたところを、プロギタリストのTAIRAが偶然居合わせてスカウトする。TAIRAの紹介でkaraageが妹子の声を聴き、そのハスキーで透明感のある声質に確信を得たことで、ついに5人が揃った。ギターのペトルにとっては、高校の同級生である妹子との7年ぶりの再会でもあった。</p>
+        </div>
+        <div class="episode-card">
+          <h3>3. ストリートから配信、そして大舞台へ</h3>
+          <p>2024年春頃から活動を開始した彼らは、まずストリートライブで5人の呼吸を合わせる道を選んだ（※本誌取材による構成）。スタジオでは完璧な演奏ができても、路上の風の中で「妹子の歌をどう立てるか」を体で覚えるためだったという。やがて配信を中心にオリジナル曲やセルフカバーを次々と発表し、2026年には「青すぎる空」が2ヶ月で37k再生を突破。いまや1,000人規模の会場でワンマンライブを行うまでに成長を遂げている。</p>
+        </div>
+      </div>
+      <figure class="history-photo">
+        <img src="img/band_live.jpg" loading="lazy" alt="ライブステージに立つkaraage53の5人。左からペトル、妹子、トノイ、ミュン、じゃんぬ">
+        <figcaption class="figcaption">ステージ上のkaraage53（左からペトル、妹子、トノイ、ミュン、じゃんぬ）</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 引用 1 -->
+  <blockquote class="lyric-interlude left">
+    <span class="lyric-quote-mark">“</span>
+    <p class="lyric-text">間違いだらけの地図でも<br>描いた軌跡は、ちゃんと光っているよ</p>
+    <p class="lyric-source">──「青すぎる空」</p>
+  </blockquote>
+
+  <!-- 02 メンバーの素顔 -->
+  <section class="chapter" id="ch02">
+    <div class="chapter-head">
+      <span class="chapter-kicker">Members</span>
+      <h2 class="chapter-title">メンバーの素顔</h2>
+      <p class="chapter-sub">異なる経歴と色を持つ5人のパーソナリティ</p>
+    </div>
+    <div class="members-grid">
+      <article class="member-card" style="--m-color: var(--c-imoko);">
+        <img class="member-photo" src="img/m_imoko.jpg" loading="lazy" alt="ライブステージのマイク前で黒いレスポールを弾きながら歌う妹子">
+        <div class="member-body">
+          <span class="member-pill">Vocal / Side Guitar（練習中）</span>
+          <h3 class="member-name">妹子<span class="member-reading">いもこ</span></h3>
+          <p class="member-desc">おっとりとした雰囲気を持ちながら、自分の意思で動くことを大切にしている。OL時代に御茶ノ水の楽器店で弾き語りをしていたところをスカウトされ加入。ハスキーで透明感のある声質でバラードを得意とする一方、ロックへの憧れも強く、現在はサイドギターを練習しながら歌うスタイルに挑んでいる。</p>
+          <div class="member-quote">「おっとりしてるって言われますけど、自分では結構頑固なほうかもしれません。ギターも、弾けるようになるまで手放したくないんです」※本誌取材</div>
+        </div>
+      </article>
+
+      <article class="member-card" style="--m-color: var(--c-petoru);">
+        <img class="member-photo" src="img/m_petoru.jpg" loading="lazy" alt="スタジオで水色のストラトキャスターを構えるペトル">
+        <div class="member-body">
+          <span class="member-pill">Guitar</span>
+          <h3 class="member-name">ペトル<span class="member-reading">ぺとる</span></h3>
+          <p class="member-desc">高校時代からプロギタリストを目指し、努力の末にスタジオワークを中心に活動していた実力派。バンド結成時、高校の同級生だった妹子と7年ぶりに再会する。水色のFender Japanストラトキャスターを愛用し、シングルコイルの抜けの良い音色が武器。トノイの熱心なファンでもある。</p>
+          <div class="member-quote">「スタジオでは求められた音を出すのが仕事でしたけど、ここでは『妹子の後ろで何を鳴らすべきか』を自分で決められるのが楽しいです」※本誌取材</div>
+        </div>
+      </article>
+
+      <article class="member-card" style="--m-color: var(--c-janne);">
+        <img class="member-photo" src="img/m_janne.jpg" loading="lazy" alt="複数のキーボードとラップトップを操るじゃんぬ">
+        <div class="member-body">
+          <span class="member-pill">Keyboard / Arranger</span>
+          <h3 class="member-name">じゃんぬ<span class="member-reading">じゃんぬ</span></h3>
+          <p class="member-desc">感情を表に出さず淡々と作業を進める、非常に優秀な現場の司令塔。元々はkaraageと同じ職場で裏方をしていたが、karaageの勧めでスタジオワークを始めた。普段から作詞作曲編曲を手がけ、妹子が持ってきたネタをその場で曲へ組み上げていく。出せない音がないよう、複数台のキーボードとソフト音源を常備する。</p>
+          <div class="member-quote">「妹子さんが鼻歌でもメモでも持ってきてくれたら、その場で骨組みは作れます。音色の引き出しは多いほうが安心なので」※本誌取材</div>
+        </div>
+      </article>
+
+      <article class="member-card" style="--m-color: var(--c-myun);">
+        <img class="member-photo" src="img/m_myun.jpg" loading="lazy" alt="サングラスをかけてベースを弾くミュン">
+        <div class="member-body">
+          <span class="member-pill">Bass</span>
+          <h3 class="member-name">ミュン<span class="member-reading">みゅん</span></h3>
+          <p class="member-desc">バンド最年少のイケメン。モテたいオーラを全開にしているため意外ともてないが、本人は軽薄というわけではなく、実は「視線を見られるのが苦手」なため常にサングラスをかけている。基本は4弦ベースを愛しつつ多弦もこなし、ベテランドラマーたちから指名が入るほど天才的なグルーヴ感を持つ。</p>
+          <div class="member-quote">「サングラス外すと落ち着かないんですよね……。でもベース弾いてる時だけは、トノイさんと目が合わなくても音が噛み合うんです」※本誌取材</div>
+        </div>
+      </article>
+
+      <article class="member-card" style="--m-color: var(--c-tonoi);">
+        <img class="member-photo" src="img/m_tonoi.jpg" loading="lazy" alt="ライブステージで熱くドラムを叩くトノイ">
+        <div class="member-body">
+          <span class="member-pill">Drums</span>
+          <h3 class="member-name">トノイ<span class="member-reading">とのい</span></h3>
+          <p class="member-desc">素の性格はムードメーカーかつお調子者。かつてkaraageが手掛けたバンド「LTT」のドラマーだったが、ベーシストの逝去による解散後、心を閉ざして黙々とスタジオワークを続けていた。熱心な勧誘を受けて加入し、少しずつ元の明るさを取り戻しつつある。生音が大きく感情的でありながら、正確無比なプレイが持ち味。</p>
+          <div class="member-quote">「スタジオで譜面通りに叩くのも嫌いじゃないけど、やっぱりバンドでデカい音出すと血が騒ぎますね。ミュンが下にいるから暴れられる」※本誌取材</div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- 03 音楽的ルーツ -->
+  <section class="chapter" id="ch03">
+    <div class="chapter-head">
+      <span class="chapter-kicker">Musical Roots</span>
+      <h2 class="chapter-title">音楽的ルーツ：5人を形づくった音</h2>
+      <p class="chapter-sub">スタジオワークや青春の記憶から、現在のkaraage53へ</p>
+    </div>
+    <div class="roots-list">
+      <div class="roots-row">
+        <div class="roots-who">
+          <span class="name-pill bg-imoko">妹子</span>
+          <span style="font-size:12px;color:var(--mute);">Vocal</span>
+        </div>
+        <div class="roots-cards">
+          <div class="disc-card">
+            <div class="disc-era">原点（本誌の見立て）</div>
+            <div class="disc-title">邦楽ギター弾き語り・ポップス群</div>
+            <div class="disc-artist">楽器店での試奏につながった素地 ※本誌の選</div>
+          </div>
+          <div class="roots-arrow">→</div>
+          <div class="disc-card">
+            <div class="disc-era">いまにつながる1枚</div>
+            <div class="disc-title">唯一のアルバム（タイトル非公開）</div>
+            <div class="disc-artist">LTT（活動1年未満で解散）</div>
+          </div>
+        </div>
+        <p class="roots-reason">プロデューサーkaraageが以前手掛けていたLTTの1枚が、妹子にとって「バンドで鳴らすロック」の決定的な指針になっている。</p>
+      </div>
+
+      <div class="roots-row">
+        <div class="roots-who">
+          <span class="name-pill bg-petoru">ペトル</span>
+          <span style="font-size:12px;color:var(--mute);">Guitar</span>
+        </div>
+        <div class="roots-cards">
+          <div class="disc-card">
+            <div class="disc-era">集め続けた原点</div>
+            <div class="disc-title">スタジオワーク参加音源群</div>
+            <div class="disc-artist">トノイ参加作品各種</div>
+          </div>
+          <div class="roots-arrow">→</div>
+          <div class="disc-card">
+            <div class="disc-era">いまにつながる1枚</div>
+            <div class="disc-title">LTT 唯一のアルバム</div>
+            <div class="disc-artist">LTT</div>
+          </div>
+        </div>
+        <p class="roots-reason">LTT時代からのトノイの熱烈なファン。LTT以外のスタジオワーク音源まで収集していたほどで、同じバンドで音を合わせられる現在を誰より喜んでいる。</p>
+      </div>
+
+      <div class="roots-row">
+        <div class="roots-who">
+          <span class="name-pill bg-janne">じゃんぬ</span>
+          <span style="font-size:12px;color:var(--mute);">Keyboard</span>
+        </div>
+        <div class="roots-cards">
+          <div class="disc-card">
+            <div class="disc-era">文化の入口</div>
+            <div class="disc-title">アメリカ西海岸のヒップホップ文化全般</div>
+            <div class="disc-artist">ビート感とレイヤーの礎</div>
+          </div>
+          <div class="roots-arrow">→</div>
+          <div class="disc-card">
+            <div class="disc-era">いまにつながる音</div>
+            <div class="disc-title">オルタナティブロック全般</div>
+            <div class="disc-artist">バンドサウンドとの融合</div>
+          </div>
+        </div>
+        <p class="roots-reason">西海岸ヒップホップの太いリズム解釈と、オルタナティブロックの自由な質感が、じゃんぬのハイブリッドな編曲力を支えている。</p>
+      </div>
+
+      <div class="roots-row">
+        <div class="roots-who">
+          <span class="name-pill bg-myun">ミュン</span>
+          <span style="font-size:12px;color:var(--mute);">Bass</span>
+        </div>
+        <div class="roots-cards">
+          <div class="disc-card">
+            <div class="disc-era">衝撃の1枚</div>
+            <div class="disc-title">Awake</div>
+            <div class="disc-artist">Dream Theater（1994）</div>
+          </div>
+          <div class="roots-arrow">→</div>
+          <div class="disc-card">
+            <div class="disc-era">いまにつながる実践</div>
+            <div class="disc-title">4弦を軸にしたスタジオグルーヴ</div>
+            <div class="disc-artist">歌を支える低音 ※本誌の見立て</div>
+          </div>
+        </div>
+        <p class="roots-reason">プログレッシブな変拍子や多弦の技巧を通過した上で、あえて4弦ベースの芯のある鳴りと歌心のあるグルーヴを最優先している。</p>
+      </div>
+
+      <div class="roots-row">
+        <div class="roots-who">
+          <span class="name-pill bg-tonoi">トノイ</span>
+          <span style="font-size:12px;color:var(--mute);">Drums</span>
+        </div>
+        <div class="roots-cards">
+          <div class="disc-card">
+            <div class="disc-era">揺るがぬ名盤</div>
+            <div class="disc-title">TOTO IV（聖なる剣）</div>
+            <div class="disc-artist">TOTO（1982）</div>
+          </div>
+          <div class="roots-arrow">→</div>
+          <div class="disc-card">
+            <div class="disc-era">いまにつながる音</div>
+            <div class="disc-title">正確無比かつ感情的な生ドラム</div>
+            <div class="disc-artist">karaage53のダイナミクス ※本誌の見立て</div>
+          </div>
+        </div>
+        <p class="roots-reason">伝説的セッションミュージシャン集団TOTOの緻密さと歌心。「勢いがあるのに崩れない」トノイのドラムの原点そのもの。</p>
+      </div>
+    </div>
+    <p class="note-line">※メンバーが挙げた作品・ルーツをもとに構成。一部補足項目は「※本誌の選」「※本誌の見立て」として注記しています。</p>
+  </section>
+
+  <!-- 引用 2 -->
+  <blockquote class="lyric-interlude right">
+    <span class="lyric-quote-mark">“</span>
+    <p class="lyric-text">午前0時、嘘が壊れてく<br>世界一可愛い嘘つきの Love Game!</p>
+    <p class="lyric-source">──「嘘つきシンデレラ」</p>
+  </blockquote>
+
+  <!-- 04 全員インタビュー -->
+  <section class="chapter" id="ch04">
+    <div class="chapter-head">
+      <span class="chapter-kicker">Group Interview</span>
+      <h2 class="chapter-title">メンバー全員インタビュー</h2>
+      <p class="chapter-sub">5人が語る、出会いの奇跡と「karaage53」の作り方（※本誌取材構成・2,500字超）</p>
+    </div>
+    <div class="interview-wrap">
+      <div class="interview-body">
+        <p class="iv-q">――スタジオミュージシャンあがりの4人と、OLから飛び込んだ妹子さんという組み合わせです。最初に5人で音を出したときの空気はどうでしたか？</p>
+        <p class="iv-a"><span class="name-pill bg-imoko">妹子</span>最初はもう、緊張で手も声も震えていました。だって皆さんプロとして現場で弾いてきた方ばかりだし、私は御茶ノ水でちょっとギターを弾いて歌っていただけだったので。でも、ペトルが高校の同級生で、7年ぶりに顔を見た瞬間に少しだけ肩の力が抜けたのを覚えています。</p>
+        <p class="iv-a"><span class="name-pill bg-petoru">ペトル</span>いや、俺のほうがびっくりしたよ。「え、あの時の妹子？」って。でも声を聴いた瞬間に納得しました。技術でどうこうするんじゃなくて、言葉の輪郭がまっすぐ耳に入ってくる声なんです。俺たちが後ろでいくら複雑なことをやっても、全部受け止めてくれそうだなって。</p>
+        <p class="iv-a"><span class="name-pill bg-tonoi">トノイ</span>俺は最初、正直ちょっと構えてたんだよね。前のバンド（LTT）が終わってから、ずっと一人で黙々とスタジオの仕事ばかりしてたから。またバンドをやるっていう熱量に自分がついていけるのかって。でも、初回のリハでミュンと合わせた瞬間、「あ、このリズム隊なら何やっても大丈夫だ」って思えた。こいつ、普段はちょっとチャラく見えるけど（笑）、音だけは嘘をつかないから。</p>
+        <p class="iv-a"><span class="name-pill bg-myun">ミュン</span>ちょっと、チャラく見えるって記事に書かれちゃうじゃないですか！　視線が怖いからサングラスしてるだけなのに……。でもトノイさんのドラムは生音がすごくデカくて、しかも一切ヨレないんです。僕、普段から4弦ベースの太い鳴りが好きなんですけど、トノイさんのキックに合わせると自然にグルーヴが跳ねるんですよね。</p>
+        <p class="iv-a"><span class="name-pill bg-janne">じゃんぬ</span>4人の演奏が噛み合うのは最初から分かっていました。私の仕事は、妹子さんが持ってきた断片や感情を、この4人が一番気持ちよく鳴らせる形に整理して、足りない音があれば鍵盤とソフト音源で埋めること。淡々と進めるだけです。</p>
+
+        <div class="pull-quote">「妹子さんが持ってきた小さな感情を、4人の職人が一番壊れないように抱えて鳴らす。それがうちのバンドの形です」（じゃんぬ）</div>
+
+        <p class="iv-q">――制作の現場では、具体的にどのように曲が生まれていくのでしょう？　SunoやYouTubeなど、配信中心のスタイルも特徴的です。</p>
+        <p class="iv-a"><span class="name-pill bg-janne">じゃんぬ</span>まず妹子さんから「こういう景色の曲が歌いたい」とか、日常のメモや鼻歌が出てきます。それを私が受け取って、その場でコードとリズムの骨組みを組み立てます。ヒップホップ的なビートの抜き差しを入れることもあれば、ストレートなロックにすることもある。出せない音があるのが嫌なので、スタジオにはキーボードを何台も並べて、ソフト音源も常にスタンバイしています。</p>
+        <p class="iv-a"><span class="name-pill bg-imoko">妹子</span>私、おっとりしてるって言われるんですけど、歌いたいテーマだけは譲れないところがあって。「青すぎる空」のときは、朝のホームで靴音を聞きながら浮かんだ言葉をそのまま持っていったんです。そしたらじゃんぬさんがすぐにリズムをつけてくれて、ペトルが水色のストラトで爽やかなカッティングを重ねてくれて。</p>
+        <p class="iv-a"><span class="name-pill bg-petoru">ペトル</span>あの曲はシングルコイルの粒立ちが命ですね。左右に振ったギターの掛け合いと、ミュンのスラップ気味のベースが絡み合って、聴いてて気持ちいい推進力が出たと思う。公開して2ヶ月で37k再生まで伸びたときは、みんなでスマホ見ながら声が出ました。</p>
+
+        <p class="iv-q">――最新の「嘘つきシンデレラ」は、これまでの爽やかなロックとはまた違う、ハイパーポップ寄りの毒っ気ある一曲ですね。</p>
+        <p class="iv-a"><span class="name-pill bg-imoko">妹子</span>女子大生の友人が「計算高い女の子の本音」みたいなネタを話してくれて、それがすごく面白かったんです。普段の私とは正反対のキャラクターだからこそ、思い切り演じて歌うのが楽しくて！</p>
+        <p class="iv-a"><span class="name-pill bg-tonoi">トノイ</span>BPM189近いスピード感の中で、途中でハーフタイムに落ちたり転調したり、叩いててめちゃくちゃスリリングだったよ。スタジオあがりの腕の見せどころっていうか、複雑な展開でも勢いを殺さずに叩き切るのが快感なんだよね。</p>
+        <p class="iv-a"><span class="name-pill bg-myun">ミュン</span>あんなに速いのに、最後は急に無音になって囁きだけになるじゃないですか。ライブでやるときは息を止めるくらい集中しますよ。</p>
+
+        <p class="iv-q">――ストリートライブから始まり、いまや1,000人規模の会場でワンマンができるまでになりました。今後の目標を教えてください。</p>
+        <p class="iv-a"><span class="name-pill bg-imoko">妹子</span>いまはサイドギターを練習しながら歌うことにも挑戦しています。まだアルバムは出さず配信中心で進めていきますが、1曲1曲が誰かの日常の居場所になってくれたら嬉しいです。</p>
+        <p class="iv-a"><span class="name-pill bg-tonoi">トノイ</span>俺はもう、この5人で鳴らせる時間が1秒でも長く続いてくれればそれでいい。1,000人の前でも、路上のときと同じ熱量でデカい音を叩き続けますよ。</p>
+      </div>
+      <aside class="interview-side">
+        <figure class="side-photo">
+          <img src="img/duo_live.jpg" loading="lazy" alt="ステージ上でアイコンタクトを取りながら演奏するペトルと妹子">
+          <figcaption class="figcaption">高校の同級生でもあるペトル（左）と妹子（右）。息の合った掛け合いがライブの核</figcaption>
+        </figure>
+      </aside>
+    </div>
+    <p class="note-line">※インタビューの発言内容は、ご提供いただいた事実関係をもとに構成した本誌取材記事です。</p>
+  </section>
+
+  <!-- 05 創作ノート -->
+  <section class="chapter" id="ch05">
+    <div class="chapter-head">
+      <span class="chapter-kicker">Creation Notes</span>
+      <h2 class="chapter-title">創作ノート：妹子の言葉と、じゃんぬの設計図</h2>
+      <p class="chapter-sub">日常のメモから歌へ変わる瞬間（※取り消し線・余白メモは再現イメージです）</p>
+    </div>
+    <div class="notes-grid">
+      <div class="notebook-card tilt-l">
+        <span class="notebook-pin"></span>
+        <div class="notebook-song">NOTE 01｜青すぎる空</div>
+        <p class="notebook-hand">
+          <del>改札を抜けた先の朝の光</del><br>
+          すり減らした靴の音で<br>
+          朝のホームに溶けていく<br>
+          「あの頃は」なんて言葉<br>
+          まだ少し、遠い未来の気がしてた
+        </p>
+        <div class="notebook-margin">じゃんぬメモ：ここは125BPM前後でタイトに。水色ストラトの乾いたカッティングから入ると朝の空気が出る。</div>
+        <p class="notebook-cap">通勤時のホームで書かれたフレーズが、代表曲の冒頭になった。</p>
+      </div>
+
+      <div class="notebook-card tilt-r">
+        <span class="notebook-pin"></span>
+        <div class="notebook-song">NOTE 02｜嘘つきシンデレラ</div>
+        <p class="notebook-hand">
+          <del>可愛く見せるための作戦会議</del><br>
+          前髪の角度はミリ単位で計算済み<br>
+          小首をかしげて「わかんなぁい」って笑うの<br>
+          誰もが羨む清純派のヒロインでしょ？
+        </p>
+        <div class="notebook-margin">妹子メモ：友人の女子大生から聞いたエピソードが強烈すぎて一行目から決定。少し悪戯っぽく歌う。</div>
+        <p class="notebook-cap">普段のおっとりしたキャラクターとのギャップが光る一節。</p>
+      </div>
+
+      <div class="notebook-card tilt-r">
+        <span class="notebook-pin"></span>
+        <div class="notebook-song">NOTE 03｜ウツシヨノイズ</div>
+        <p class="notebook-hand">
+          <del>スマホの画面をずっと見ている</del><br>
+          耳朶（みみたぶ）を塞ぐ　白き双子（イヤホン）<br>
+          喧騒を撥（は）ね退け　独り現世（うつしよ）を彷徨う
+        </p>
+        <div class="notebook-margin">じゃんぬメモ：和楽器の質感とローファイなシンセを混ぜて、夜の街の浮遊感を作る。</div>
+        <p class="notebook-cap">現代の通信と古語のような響きが交差する実験作。</p>
+      </div>
+
+      <div class="notebook-card tilt-l">
+        <span class="notebook-pin"></span>
+        <div class="notebook-song">NOTE 04｜Brand New Residue</div>
+        <p class="notebook-hand">
+          <del>変わらない毎日をやり過ごす</del><br>
+          止まった針を　見つめてた<br>
+          閉じ込めた熱を　やり過ごして<br>
+          「これでいい」と　言い聞かせるたび<br>
+          自分の輪郭が　薄れていく
+        </p>
+        <div class="notebook-margin">トノイメモ：ここはベースとスネアの重さで引っ張って、サビで一気に開放したい。</div>
+        <p class="notebook-cap">TAIRAのギターも加わり、バンドのロック側面が炸裂した転機の一曲。</p>
+      </div>
+    </div>
+    <p class="note-line">※取り消し線は、ノートで消されていた言葉（本誌による創作再現）です。採用された歌詞はSuno記載の原文をそのまま引用しています。</p>
+  </section>
+
+  <!-- 06 作風の地図 -->
+  <section class="chapter" id="ch06">
+    <div class="chapter-head">
+      <span class="chapter-kicker">Style Map</span>
+      <h2 class="chapter-title">作風の地図：全40曲の広がり</h2>
+      <p class="chapter-sub">2025年夏の実験期から、2026年秋のバンドサウンド確立まで</p>
+    </div>
+    <div class="map-panel">
+      <div class="map-legend">
+        <span class="legend-item"><span class="legend-dot c-rock"></span>ロック／ギター主導</span>
+        <span class="legend-item"><span class="legend-dot c-electro"></span>エレクトロ／ダンス／変則</span>
+        <span class="legend-item"><span class="legend-dot c-ballad"></span>バラード／R&amp;B／アコースティック</span>
+        <span class="legend-item"><span class="legend-dot c-ska"></span>スカ／ファンク／ポップ</span>
+        <span class="legend-item"><span class="legend-dot c-cover"></span>カバー／インスト</span>
+      </div>
+      <div class="map-eras">
+        <div class="era-col">
+          <h4>2025.06 – 2025.11（黎明・実験期）</h4>
+          <ul class="era-tracks">
+            <li><span class="dot c-electro"></span>Beyond the Corridor of Ice</li>
+            <li><span class="dot c-cover"></span>The Entertainer (cover)</li>
+            <li><span class="dot c-cover"></span>ムーンライトセレナーデ(cover)</li>
+            <li><span class="dot c-cover"></span>Giant Steps(Cover)</li>
+            <li><span class="dot c-cover"></span>星の歌 (Hoshi no Uta) (cover)</li>
+            <li><span class="dot c-ballad"></span>スカビオサ</li>
+            <li><span class="dot c-ska"></span>Iolite～道しるべ～</li>
+            <li><span class="dot c-ballad"></span>探求の循環</li>
+            <li><span class="dot c-rock"></span>Royal Blue Truth</li>
+            <li><span class="dot c-rock"></span>Folded Sky</li>
+          </ul>
+        </div>
+        <div class="era-col">
+          <h4>2025.12 – 2026.02（拡張・越境期）</h4>
+          <ul class="era-tracks">
+            <li><span class="dot c-rock"></span>Schrödinger's Kitty</li>
+            <li><span class="dot c-cover"></span>夏の足音 (Cover)</li>
+            <li><span class="dot c-cover"></span>スカのノリで (Cover)</li>
+            <li><span class="dot c-electro"></span>Choose the Wind</li>
+            <li><span class="dot c-electro"></span>Break the Mask</li>
+            <li><span class="dot c-ska"></span>Sun-Drenched Ice</li>
+            <li><span class="dot c-ballad"></span>ウツシヨノイズ</li>
+            <li><span class="dot c-rock"></span>Rendezvous in the Dark</li>
+            <li><span class="dot c-ska"></span>Midnight Calories</li>
+            <li><span class="dot c-ballad"></span>Pastel Humidity [SSC8]</li>
+            <li><span class="dot c-ballad"></span>Leftover in my Pocket</li>
+            <li><span class="dot c-electro"></span>Beautiful Nightmare</li>
+            <li><span class="dot c-cover"></span>モノクロの世界(Cover)</li>
+          </ul>
+        </div>
+        <div class="era-col">
+          <h4>2026.03 – 2026.07（バンド深化期）</h4>
+          <ul class="era-tracks">
+            <li><span class="dot c-rock"></span>After-party Ghost</li>
+            <li><span class="dot c-rock"></span>Resonance Overdrive</li>
+            <li><span class="dot c-rock"></span>echoes in the light</li>
+            <li><span class="dot c-electro"></span>Invisible Connections</li>
+            <li><span class="dot c-rock"></span>Brand New Residue</li>
+            <li><span class="dot c-ska"></span>Sync-Link-Step</li>
+            <li><span class="dot c-ballad"></span>虹彩の夜に -Sphene-</li>
+          </ul>
+        </div>
+        <div class="era-col">
+          <h4>2026.09 – 2026.10（成熟・最新期）</h4>
+          <ul class="era-tracks">
+            <li><span class="dot c-ballad"></span>Autumn Feast 2026</li>
+            <li><span class="dot c-ballad"></span>タイムマシン</li>
+            <li><span class="dot c-rock"></span>カラフルレイン</li>
+            <li><span class="dot c-rock"></span>じーちゃんの庭</li>
+            <li><span class="dot c-electro"></span>Labyrinth Nightmare</li>
+            <li><span class="dot c-ballad"></span>会話する相手が君で良かった</li>
+            <li><span class="dot c-cover"></span>５分の魔法 (Cover)</li>
+            <li><span class="dot c-ballad"></span>誓う夜明け — Oath of Dawn —</li>
+            <li><span class="dot c-rock"></span>青すぎる空</li>
+            <li><span class="dot c-electro"></span>嘘つきシンデレラ</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 引用 3 -->
+  <blockquote class="lyric-interlude left">
+    <span class="lyric-quote-mark">“</span>
+    <p class="lyric-text">Brand New Residue!　殻を突き破って<br>新しい私（ひかり）が　今、走り出す</p>
+    <p class="lyric-source">──「Brand New Residue」</p>
+  </blockquote>
+
+  <!-- 07 論考 -->
+  <section class="chapter" id="ch07">
+    <div class="chapter-head">
+      <span class="chapter-kicker">Critical Essay</span>
+      <h2 class="chapter-title">論考：「青い光」と「仮面」のあいだで</h2>
+      <p class="chapter-sub">全40曲の歌詞を貫く、境界線と夜明けの物語</p>
+    </div>
+    <p class="essay-byline">文＝残響編集部</p>
+    <div class="essay-cols">
+      <p>karaage53の楽曲群を最初から最新作まで通して聴くと、ジャンルの振れ幅の大きさにまず驚かされる。ジャズ・スタンダードの三味線フュージョン（「Giant Steps(Cover)」）やチェンバロが跳ねるバロック・ワルツ（「会話する相手が君で良かった」）、あるいは180BPMを超えるドラムンベース・ロック（「Break the Mask」「嘘つきシンデレラ」）まで、その音楽的語彙は限りなく広い。だが、どれほどサウンドの衣装が変わっても、妹子の声によって歌われる言葉の奥には、驚くほど一貫した主題が流れている。</p>
+      <p>それは「境界線の内側と外側」をめぐる物語だ。初期の重要曲「スカビオサ」において、彼女は「君への想いを 静かに手放す もう一度 笑えるように」と歌い、過去の痛みを風に手放すことで前を向く。続く「Iolite～道しるべ～　#JewelHarmonics」では、「分岐だらけの夜道、標識は滲んで」立ち尽くしながらも、「角度を変えたら 光が見えた」と視点を変えることで航路を見出す。そして「Royal Blue Truth」では、「装飾された表面の下 隠された想いがある」と歌い、深い青の石に真実を託す。</p>
+      <h3>仮面を外す勇気と、演じる楽しさ</h3>
+      <p>2026年に入ると、その主題は「仮面」や「殻」という具体的なモチーフへと結晶していく。「Break the Mask」では「作り笑いの下で息を止めてた」自分を問い詰め、「偽りの自分を叩き壊せ、砕けた破片で光れ」と激しく叫ぶ。同じ1月に発表された「Choose the Wind」でも、「閉ざされた鳥籠を飛び出して、見上げた空はどこまでも青かった」と、自らルールを飛び越える決意が歌われる。ここには、OLという安定した日常から御茶ノ水の試奏室を経てバンドの世界へ飛び込んだ妹子自身の歩みと、解散の喪失から再びスティックを握ったトノイの再起とが、静かに重なり合っているように聴こえる。</p>
+      <p>一方で興味深いのは、最新作「嘘つきシンデレラ」や「Labyrinth Nightmare」「Beautiful Nightmare」に見られる「仮面を楽しむ」視点だ。「前髪の角度はミリ単位で計算済み」「偽りの仮面をつけて夜を歩く」と歌うとき、彼女の声には悲壮感ではなく、どこか軽やかな演技の愉悦がある。自分を縛るための嘘を壊したからこそ、物語としての嘘を遊び心でまとえるようになったとも言えるだろう。</p>
+      <h3>「青すぎる空」が示す現在地</h3>
+      <p>そして2026年10月の代表曲「青すぎる空」である。「すり減らした靴の音で 朝のホームに溶けていく」という生活のディテールから始まり、「間違いだらけの地図でも 描いた軌跡は、ちゃんと光っているよ」と肯定するこの曲は、karaage53が辿り着いた一つの到達点だ。そこにはもう、自分の輪郭を疑う不安はない。スタジオミュージシャンあがりの4人が鳴らす精密で温度のあるバンドサウンドに支えられ、妹子のハスキーで透明な声は、ただまっすぐに今日の空を見上げている。都会の夜を抜け、彼女たちの音楽はいま、確かな夜明けの光の中に立っている。</p>
+    </div>
+  </section>
+
+  <!-- 08 アルバム・連作 -->
+  <section class="chapter" id="ch08">
+    <div class="chapter-head">
+      <span class="chapter-kicker">Singles &amp; Series</span>
+      <h2 class="chapter-title">配信中心の展開と、楽曲群の連関</h2>
+      <p class="chapter-sub">アルバム未発売の現在地と、40曲の中に見える3つの水脈</p>
+    </div>
+    <p style="color:var(--ink-soft);margin-bottom:24px;">karaage53は現時点でフィジカル／配信ともにアルバム作品を持っておらず、1曲ごとの配信を中心に活動している。しかし40曲の歩みを振り返ると、いくつかの明確なテーマや企画のまとまりが浮かび上がる。</p>
+    <div class="series-grid">
+      <div class="series-card">
+        <span class="series-tag">SERIES 01</span>
+        <h3>青い宝石と光のモチーフ</h3>
+        <p>アイオライト、ラピスラズリ、スフェーンといった鉱物や、虹彩・夜明けなど「光の屈折」をタイトルや歌詞に織り込んだ楽曲群。青と黒を基調とするバンドの視覚イメージとも深く呼応する。</p>
+        <ul class="series-songs">
+          <li>Iolite～道しるべ～</li>
+          <li>Royal Blue Truth</li>
+          <li>虹彩の夜に -Sphene-</li>
+          <li>青すぎる空</li>
+        </ul>
+      </div>
+      <div class="series-card">
+        <span class="series-tag">SERIES 02</span>
+        <h3>バンドサウンド深化のロック群</h3>
+        <p>YouTube版で生ギターやギターソロの追加・差し替えが行われるなど、スタジオミュージシャン集団としての演奏力を前面に押し出したライブ映えするロック・トラック。</p>
+        <ul class="series-songs">
+          <li>Resonance Overdrive</li>
+          <li>echoes in the light</li>
+          <li>Brand New Residue</li>
+          <li>Break the Mask</li>
+        </ul>
+      </div>
+      <div class="series-card">
+        <span class="series-tag">SERIES 03</span>
+        <h3>セルフカバー＆実験作</h3>
+        <p>既存曲のアレンジ刷新（Cover表記）、ジャズやラグタイムのクロスオーバー、さらにSunoのコミュニティ企画（SSC7 / SSC8）への参加作など、じゃんぬの引き出しの広さが光る。</p>
+        <ul class="series-songs">
+          <li>Beyond the Corridor of Ice[SSC7,Japan]</li>
+          <li>Pastel Humidity [SSC8,Japan]</li>
+          <li>夏の足音 (Cover)</li>
+          <li>５分の魔法 (Cover)</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- 引用 4 -->
+  <blockquote class="lyric-interlude right">
+    <span class="lyric-quote-mark">“</span>
+    <p class="lyric-text">引きずった鎖を、旋律（メロディ）に変えて<br>自由に飛び出そうぜ、あの日みたいに</p>
+    <p class="lyric-source">──「echoes in the light」</p>
+  </blockquote>
+
+  <!-- 09 キーワード辞典 -->
+  <section class="chapter" id="ch09">
+    <div class="chapter-head">
+      <span class="chapter-kicker">Keywords</span>
+      <h2 class="chapter-title">karaage53を読み解く6つの言葉</h2>
+      <p class="chapter-sub">楽曲のいたるところに顔を出す、重要なモチーフ</p>
+    </div>
+    <div class="kw-grid">
+      <div class="kw-card">
+        <h3 class="kw-word">青</h3>
+        <span class="kw-read">あお / Blue</span>
+        <p class="kw-songs">登場曲：「青すぎる空」「Royal Blue Truth」「Iolite～道しるべ～」「Choose the Wind」</p>
+        <p class="kw-desc">バンドのテーマカラーであり、迷いの中にある静けさと、突き抜ける希望の両方を象徴する色。ラピスラズリやアイオライトといった青い石もたびたび登場する。</p>
+      </div>
+      <div class="kw-card">
+        <h3 class="kw-word">仮面</h3>
+        <span class="kw-read">かめん / Mask</span>
+        <p class="kw-songs">登場曲：「Break the Mask」「Labyrinth Nightmare」「誓う夜明け — Oath of Dawn —」</p>
+        <p class="kw-desc">周囲の期待に応えるための「いい子」の装いや、秘密を隠すためのペルソナ。打ち砕くべき対象として描かれることもあれば、夜の遊戯の小道具にもなる。</p>
+      </div>
+      <div class="kw-card">
+        <h3 class="kw-word">残響</h3>
+        <span class="kw-read">ざんきょう / Echo / Resonance</span>
+        <p class="kw-songs">登場曲：「Resonance Overdrive」「echoes in the light」「After-party Ghost」</p>
+        <p class="kw-desc">音が鳴り止んだあとに空間へ残る余韻や、過去の記憶が現在に響くこと。消えてしまった時間や想いも、旋律に変えて連れていくという肯定の響きを持つ。</p>
+      </div>
+      <div class="kw-card">
+        <h3 class="kw-word">夜明け</h3>
+        <span class="kw-read">よあけ / Dawn</span>
+        <p class="kw-songs">登場曲：「誓う夜明け — Oath of Dawn —」「Iolite～道しるべ～」「After-party Ghost」</p>
+        <p class="kw-desc">長い迷いや孤独な夜の終わりに訪れる光。「引き返す夜明けなどない」と歌われるように、覚悟を決めて一歩を踏み出す瞬間のメタファーとして機能する。</p>
+      </div>
+      <div class="kw-card">
+        <h3 class="kw-word">風</h3>
+        <span class="kw-read">かぜ / Wind</span>
+        <p class="kw-songs">登場曲：「Choose the Wind」「スカビオサ」「Pastel Humidity」「Leftover in my Pocket」</p>
+        <p class="kw-desc">季節の移ろいや、自分の意思で選び取る未来の象徴。「風向きは自分で決める」というフレーズに、バンド全体の自立した姿勢が表れている。</p>
+      </div>
+      <div class="kw-card">
+        <h3 class="kw-word">日常</h3>
+        <span class="kw-read">にちじょう / Everyday</span>
+        <p class="kw-songs">登場曲：「５分の魔法 (Cover)」「カラフルレイン」「Midnight Calories」「Invisible Connections」</p>
+        <p class="kw-desc">朝のホーム、散らかった部屋、深夜2時のカップ麺、残業後のパソコン。壮大なロックの隣に、等身大の生活の手触りが常に置かれているのがこのバンドの優しさだ。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 10 音の解剖 -->
+  <section class="chapter" id="ch10">
+    <div class="chapter-head">
+      <span class="chapter-kicker">Sound Anatomy</span>
+      <h2 class="chapter-title">音の解剖：5つの音が噛み合う仕組み</h2>
+      <p class="chapter-sub">パート別の役割、「青すぎる空」の出入り図、全40曲データ一覧</p>
+    </div>
+
+    <div class="anatomy-cards">
+      <div class="anatomy-card" style="--m-color: var(--c-imoko);">
+        <span class="name-pill bg-imoko">妹子</span>
+        <div class="anatomy-role">役割：物語を運ぶ／透き通る芯</div>
+        <p class="anatomy-text">ハスキーな息遣いと透明感のある高音が同居。速いロックでも言葉が潰れず、バラードでは囁きから力強いロングトーンまで自在に操る。</p>
+        <div class="meter-row"><span>前に出る</span><div class="meter-track"><div class="meter-fill" style="width:90%"></div></div><span>9/10</span></div>
+        <div class="meter-row"><span>音数</span><div class="meter-track"><div class="meter-fill" style="width:60%"></div></div><span>6/10</span></div>
+        <div class="meter-row"><span>揺れ</span><div class="meter-track"><div class="meter-fill" style="width:70%"></div></div><span>7/10</span></div>
+      </div>
+
+      <div class="anatomy-card" style="--m-color: var(--c-petoru);">
+        <span class="name-pill bg-petoru">ペトル</span>
+        <div class="anatomy-role">役割：輪郭を刻む／彩りを足す</div>
+        <p class="anatomy-text">水色のFender Japanストラトから放たれるシングルコイルの歯切れよいカッティングと、歌に寄り添う空間系アルペジオが持ち味。</p>
+        <div class="meter-row"><span>前に出る</span><div class="meter-track"><div class="meter-fill" style="width:70%"></div></div><span>7/10</span></div>
+        <div class="meter-row"><span>音数</span><div class="meter-track"><div class="meter-fill" style="width:70%"></div></div><span>7/10</span></div>
+        <div class="meter-row"><span>揺れ</span><div class="meter-track"><div class="meter-fill" style="width:50%"></div></div><span>5/10</span></div>
+      </div>
+
+      <div class="anatomy-card" style="--m-color: var(--c-janne);">
+        <span class="name-pill bg-janne">じゃんぬ</span>
+        <div class="anatomy-role">役割：世界観を設計する／隙間を埋める</div>
+        <p class="anatomy-text">複数台のキーボードとソフト音源を駆使。ピアノ、ローズ、ブラス、和楽器の音色まで曲ごとに最適配置し、全体の空気を統率する。</p>
+        <div class="meter-row"><span>前に出る</span><div class="meter-track"><div class="meter-fill" style="width:60%"></div></div><span>6/10</span></div>
+        <div class="meter-row"><span>音数</span><div class="meter-track"><div class="meter-fill" style="width:90%"></div></div><span>9/10</span></div>
+        <div class="meter-row"><span>揺れ</span><div class="meter-track"><div class="meter-fill" style="width:60%"></div></div><span>6/10</span></div>
+      </div>
+
+      <div class="anatomy-card" style="--m-color: var(--c-myun);">
+        <span class="name-pill bg-myun">ミュン</span>
+        <div class="anatomy-role">役割：跳ねる／低音を歌わせる</div>
+        <p class="anatomy-text">4弦ベースを基本に、指弾きの温かいボトムからスラップの鋭いアタックまで自在。ギターとドラムの隙間を縫うメロディックなラインが光る。</p>
+        <div class="meter-row"><span>前に出る</span><div class="meter-track"><div class="meter-fill" style="width:80%"></div></div><span>8/10</span></div>
+        <div class="meter-row"><span>音数</span><div class="meter-track"><div class="meter-fill" style="width:80%"></div></div><span>8/10</span></div>
+        <div class="meter-row"><span>揺れ</span><div class="meter-track"><div class="meter-fill" style="width:80%"></div></div><span>8/10</span></div>
+      </div>
+
+      <div class="anatomy-card" style="--m-color: var(--c-tonoi);">
+        <span class="name-pill bg-tonoi">トノイ</span>
+        <div class="anatomy-role">役割：押し出す／景色を変える</div>
+        <p class="anatomy-text">生音が大きく感情的でありながら、ゴーストノートやシンコペーションの精度は極めて高い。複雑なフィルインで楽曲に爆発的な推進力を与える。</p>
+        <div class="meter-row"><span>前に出る</span><div class="meter-track"><div class="meter-fill" style="width:80%"></div></div><span>8/10</span></div>
+        <div class="meter-row"><span>音数</span><div class="meter-track"><div class="meter-fill" style="width:80%"></div></div><span>8/10</span></div>
+        <div class="meter-row"><span>揺れ</span><div class="meter-track"><div class="meter-fill" style="width:40%"></div></div><span>4/10</span></div>
+      </div>
+    </div>
+    <p class="note-line" style="margin-top:-20px;margin-bottom:32px;">※メーターの数値は本誌の見立てです。</p>
+
+    <!-- 楽器の出入り図 -->
+    <div class="lane-box">
+      <h3 class="lane-title">代表曲「青すぎる空」楽器の出入り図</h3>
+      <p class="lane-sub">実測 125.6 BPM / Key: Bb major / 3:19（199.88s）── 濃い＝前に出る、薄い＝控えめ、空白＝休み</p>
+      <div class="lane-grid">
+        <div class="lane-head">パート</div>
+        <div class="lane-head">0:00–0:16<br>Intro</div>
+        <div class="lane-head">0:16–0:31<br>Verse 1</div>
+        <div class="lane-head">0:31–1:02<br>Chorus 1</div>
+        <div class="lane-head">1:02–1:48<br>Verse 2</div>
+        <div class="lane-head">1:48–2:18<br>Bridge / Solo</div>
+        <div class="lane-head">2:18–3:04<br>Final Chorus</div>
+        <div class="lane-head">3:04–3:20<br>Outro</div>
+
+        <div class="lane-label" style="color:var(--c-imoko);">妹子 (Vo)</div>
+        <div class="lane-cell"></div>
+        <div class="lane-cell high" style="--m-color:var(--c-imoko);"></div>
+        <div class="lane-cell high" style="--m-color:var(--c-imoko);"></div>
+        <div class="lane-cell high" style="--m-color:var(--c-imoko);"></div>
+        <div class="lane-cell low" style="--m-color:var(--c-imoko);"></div>
+        <div class="lane-cell high" style="--m-color:var(--c-imoko);"></div>
+        <div class="lane-cell"></div>
+
+        <div class="lane-label" style="color:var(--c-petoru);">ペトル (Gt)</div>
+        <div class="lane-cell high" style="--m-color:var(--c-petoru);"></div>
+        <div class="lane-cell low" style="--m-color:var(--c-petoru);"></div>
+        <div class="lane-cell high" style="--m-color:var(--c-petoru);"></div>
+        <div class="lane-cell high" style="--m-color:var(--c-petoru);"></div>
+        <div class="lane-cell high" style="--m-color:var(--c-petoru);"></div>
+        <div class="lane-cell high" style="--m-color:var(--c-petoru);"></div>
+        <div class="lane-cell high spot" style="--m-color:var(--c-petoru);" title="シンクロした鋭いアウトロ"></div>
+
+        <div class="lane-label" style="color:var(--c-janne);">じゃんぬ (Key)</div>
+        <div class="lane-cell low" style="--m-color:var(--c-janne);"></div>
+        <div class="lane-cell low" style="--m-color:var(--c-janne);"></div>
+        <div class="lane-cell high" style="--m-color:var(--c-janne);"></div>
+        <div class="lane-cell low" style="--m-color:var(--c-janne);"></div>
+        <div class="lane-cell high" style="--m-color:var(--c-janne);"></div>
+        <div class="lane-cell high" style="--m-color:var(--c-janne);"></div>
+        <div class="lane-cell low" style="--m-color:var(--c-janne);"></div>
+
+        <div class="lane-label" style="color:var(--c-myun);">ミュン (Ba)</div>
+        <div class="lane-cell high" style="--m-color:var(--c-myun);"></div>
+        <div class="lane-cell low" style="--m-color:var(--c-myun);"></div>
+        <div class="lane-cell high" style="--m-color:var(--c-myun);"></div>
+        <div class="lane-cell high" style="--m-color:var(--c-myun);"></div>
+        <div class="lane-cell high spot" style="--m-color:var(--c-myun);" title="激しいスラップ＆フィンガーソロ"></div>
+        <div class="lane-cell high" style="--m-color:var(--c-myun);"></div>
+        <div class="lane-cell high" style="--m-color:var(--c-myun);"></div>
+
+        <div class="lane-label" style="color:var(--c-tonoi);">トノイ (Dr)</div>
+        <div class="lane-cell high" style="--m-color:var(--c-tonoi);"></div>
+        <div class="lane-cell low" style="--m-color:var(--c-tonoi);"></div>
+        <div class="lane-cell high" style="--m-color:var(--c-tonoi);"></div>
+        <div class="lane-cell high" style="--m-color:var(--c-tonoi);"></div>
+        <div class="lane-cell high" style="--m-color:var(--c-tonoi);"></div>
+        <div class="lane-cell high" style="--m-color:var(--c-tonoi);"></div>
+        <div class="lane-cell high" style="--m-color:var(--c-tonoi);"></div>
+      </div>
+      <p class="note-line">※区間時間は楽曲解析データに基づく。パートごとの強弱・出入りは本誌の聴き取りです。白枠ハイライトは間奏のベースソロと鋭いアウトロ。</p>
+    </div>
+
+    <!-- 全曲BPM・キー表 -->
+    <div class="table-wrap">
+      <table class="spec-table">
+        <thead>
+          <tr>
+            <th>#</th>
+            <th>曲名</th>
+            <th>発表日</th>
+            <th>長さ</th>
+            <th>BPM</th>
+            <th>キー</th>
+            <th>分類</th>
+          </tr>
+        </thead>
+        <tbody id="specTableBody"></tbody>
+      </table>
+    </div>
+    <p class="note-line">※BPM・キーの数値はSunoの解析結果および楽曲制作時の指定値に基づく。「—」は未計測。</p>
+  </section>
+
+  <!-- 引用 5 -->
+  <blockquote class="lyric-interlude left">
+    <span class="lyric-quote-mark">“</span>
+    <p class="lyric-text">現世（うつしよ）の色彩は Fade away<br>夕映えに透ける Your silhouette</p>
+    <p class="lyric-source">──「ウツシヨノイズ」</p>
+  </blockquote>
+
+  <!-- 11 全曲ガイド -->
+  <section class="chapter" id="ch11">
+    <div class="chapter-head">
+      <span class="chapter-kicker">Discography Guide</span>
+      <h2 class="chapter-title">全40曲完全ガイド</h2>
+      <p class="chapter-sub">2025年6月から2026年10月まで、Sunoプレイリスト全40曲を徹底レビュー</p>
+    </div>
+
+    <div class="filter-bar" role="tablist" aria-label="楽曲フィルター">
+      <button class="filter-btn active" data-filter="all">すべて (40)</button>
+      <button class="filter-btn" data-filter="rock">ロック</button>
+      <button class="filter-btn" data-filter="electro">エレクトロ・変則</button>
+      <button class="filter-btn" data-filter="ballad">バラード・R&amp;B</button>
+      <button class="filter-btn" data-filter="ska">スカ・ファンク</button>
+      <button class="filter-btn" data-filter="cover">カバー・インスト</button>
+      <button class="filter-btn" data-filter="yt">YouTube版あり (10)</button>
+      <input id="songSearchBox" type="search" placeholder="曲名・歌詞で検索…" aria-label="曲名や歌詞で検索" style="margin-left:auto;background:var(--bg-soft);border:1px solid var(--line);color:var(--ink);padding:7px 14px;border-radius:999px;font-size:13px;min-width:190px;">
+    </div>
+
+    <div class="songs-grid" id="songsGrid"></div>
+    <p class="note-line">※メンバーひとことは本誌取材構成によるコメント、YouTube版は楽曲記載の公式URLを使用しています。</p>
+  </section>
+
+  <!-- 引用 6 -->
+  <blockquote class="lyric-interlude right">
+    <span class="lyric-quote-mark">“</span>
+    <p class="lyric-text">風向きは、今日も自分で決める。<br>I choose the wind.</p>
+    <p class="lyric-source">──「Choose the Wind」</p>
+  </blockquote>
+
+  <!-- 12 年表 -->
+  <section class="chapter" id="ch12">
+    <div class="chapter-head">
+      <span class="chapter-kicker">Timeline</span>
+      <h2 class="chapter-title">年表：karaage53の軌跡</h2>
+      <p class="chapter-sub">2024年春の始動から、40曲目の到達点まで</p>
+    </div>
+    <div class="timeline-grid">
+      <div class="timeline-list">
+        <div class="tl-item">
+          <div class="tl-year">2024 SPRING</div>
+          <p>プロデューサーkaraageのもと、スタジオミュージシャンあがりのペトル、じゃんぬ、ミュン、トノイに、御茶ノ水の楽器店でスカウトされた妹子が合流。5人組バンド「karaage53」として活動を開始する。</p>
+          <p>ストリートライブから実践をスタートし、生音でのアンサンブルを鍛え上げる。</p>
+        </div>
+        <div class="tl-item">
+          <div class="tl-year">2025.06 – 12</div>
+          <p>Sunoプレイリスト最古の楽曲「Beyond the Corridor of Ice[SSC7,Japan]」（2025.06.03）を公開。ジャズやラグタイムのカバー、さらに「スカビオサ」「Iolite～道しるべ～　#JewelHarmonics」「Folded Sky」など初期の重要曲を次々と配信。</p>
+          <p>12月には「夏の足音 (Cover)」「Schrödinger's Kitty」のYouTube版も発表し、映像表現との連動を加速させる。</p>
+        </div>
+        <div class="tl-item">
+          <div class="tl-year">2026.01 – 06</div>
+          <p>「Choose the Wind」「Break the Mask」「ウツシヨノイズ」など多様なジャンルへ越境。「Pastel Humidity [SSC8,Japan]」（2026.02.15）を経て、「Resonance Overdrive」「echoes in the light」「Brand New Residue」では生ギターの追加やソロ差し替えを行い、バンドとしてのロック・ダイナミクスを確立。</p>
+        </div>
+        <div class="tl-item">
+          <div class="tl-year">2026.07 – 10</div>
+          <p>「虹彩の夜に -Sphene-」や「誓う夜明け — Oath of Dawn —」で表現の幅を広げ、10月18日に代表曲「青すぎる空」を公開（公開2ヶ月で37k再生を記録）。10月30日には「嘘つきシンデレラ」を放ち、ライブでは1,000人規模の会場でワンマンを成功させる規模へと成長を遂げた。</p>
+        </div>
+      </div>
+      <figure class="timeline-photo">
+        <img src="img/band_live.jpg" loading="lazy" alt="1000人規模のステージで演奏するkaraage53の5人">
+        <figcaption class="figcaption">大舞台の照明を浴びる5人（左からペトル、妹子、トノイ、ミュン、じゃんぬ）</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 編集後記 -->
+  <section class="postscript">
+    <h2>編集後記</h2>
+    <p>スタジオミュージシャンあがりの4人と、御茶ノ水の楽器店で歌っていた元OLのボーカリスト。経歴だけを見れば異色の組み合わせに思えるが、取材中に交わされる冗談や音への真剣なまなざしを見ていると、この5人以外にあり得ないと思わされる瞬間が何度もあった。「青すぎる空」の軽やかな推進力も、「嘘つきシンデレラ」の痛快な遊び心も、すべては信頼し合う5人の現場から生まれている。アルバムはまだない。けれど、配信の向こう側で次にどんな音が鳴るのか、これからも追いかけ続けたい。（残響編集部）</p>
+    <img class="full-logo" src="img/logo_full.png" loading="lazy" alt="残響 ZANKYO フルロゴ">
+  </section>
+
+  <!-- あわせて読みたい / アクセスランキング -->
+  <section class="related-section" aria-label="関連記事とランキング">
+    <div class="related-col">
+      <h2 class="sub-heading">あわせて読みたい</h2>
+      <div class="related-cards">
+        <a href="#" class="rel-card">
+          <span class="rel-cat">INTERVIEW</span>
+          <h4>スタジオあがりの職人たちが、なぜ「自分のバンド」を選んだのか</h4>
+          <p>現代のセッションミュージシャンとインディーズ活動の交差点</p>
+        </a>
+        <a href="#" class="rel-card">
+          <span class="rel-cat">REVIEW</span>
+          <h4>2026年下半期・配信発ロックの現在地</h4>
+          <p>アルバムを出さずにシーンを揺らすニューカマーたち</p>
+        </a>
+        <a href="#" class="rel-card">
+          <span class="rel-cat">COLUMN</span>
+          <h4>水色のストラトキャスターが鳴らす「青」の系譜</h4>
+          <p>シングルコイルの粒立ちと日本語ロックの相性を探る</p>
+        </a>
+        <a href="#" class="rel-card">
+          <span class="rel-cat">ARCHIVE</span>
+          <h4>「LTT」とは何だったのか──1年未満で消えた伝説の記憶</h4>
+          <p>関係者の証言で振り返る、ひとつの幻のバンド（※架空特集）</p>
+        </a>
+      </div>
+    </div>
+    <aside class="ranking-col">
+      <h2 class="sub-heading">アクセスランキング</h2>
+      <ol class="ranking-list">
+        <li><a href="#"><span class="rank-num">1</span>karaage53 特集「青い静寂を連れて、確かな音を鳴らす。」</a></li>
+        <li><a href="#"><span class="rank-num">2</span>pophoper 特集「ポップを跳ねて、メロディで勝負する。」</a></li>
+        <li><a href="#"><span class="rank-num">3</span>歪み歪み 特集「曲がったまま、行けるとこまで。」</a></li>
+        <li><a href="#"><span class="rank-num">4</span>ライブレポート：1,000人の客席が揺れた夜</a></li>
+        <li><a href="#"><span class="rank-num">5</span>連載「今月の1枚」──90年代プログレと現代ベース</a></li>
+      </ol>
+    </aside>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <p>「残響」は、この特集のために作った架空の雑誌です。歌詞の引用はすべてkaraage53の楽曲から。</p>
+</footer>
+
+<script>
+const SONGS = [
+  {
+    num: 1, title: "青すぎる空", date: "2026.10.18", dur: "3:19", bpm: "125.6", key: "Bb major",
+    cat: "rock", catLabel: "ロック", cover: "img/cover_01.jpg", yt: "9ctGTsMj7Ek",
+    lyric: "ねえ、覚えているかな / 青すぎる空に、ただ憧れて走った日々を / 痛いくらいの不安も / きみの笑い声で、全部魔法に変わったから",
+    review: "公開2ヶ月で37k再生を記録した代表曲。左右に振られたタイトなギターと、スラップを交えた流麗なベースライン、そしてゴーストノートを効かせたドラムが、妹子の高音ボーカルを軽やかに押し上げる。",
+    comments: {
+      imoko: "朝のホームで浮かんだ記憶をそのまま歌いました。",
+      petoru: "水色のストラトが一番気持ちよく鳴った曲です。",
+      janne: "125BPM前後の疾走感と分離の良さにこだわりました。",
+      myun: "間奏のベースソロは指とスラップの切り替えが聴きどころ。",
+      tonoi: "シンクペーションのハイハットが叩いてて最高に楽しい。"
+    }
+  },
+  {
+    num: 2, title: "嘘つきシンデレラ", date: "2026.10.30", dur: "3:53", bpm: "189.1", key: "F major",
+    cat: "electro", catLabel: "エレクトロ・変則", cover: "img/cover_02.jpg", yt: "9Z2k_0pmajY",
+    lyric: "偶然ぶつかった曲がり角も（計算です） / あなたの好きな香りまとうのも（罠なんです）",
+    review: "女子大生の友人から提供されたネタをもとに制作された、ハイパーポップ×エレクトロ・ロックの怪作。189BPMの猛烈なビートと可愛いアイドル声からロボ声への急変、最後の無音囁きまで遊び心が満載。",
+    comments: {
+      imoko: "普段の私とは真逆の腹黒い子を演じるのが新鮮でした！",
+      petoru: "歪んだギターと8bitアルペジオの絡みが面白い。",
+      janne: "ハーフタイムへの落ち方と転調でジェットコースター感を出しました。",
+      myun: "最後の無音になる瞬間はライブでも息を止めてます。",
+      tonoi: "この速さで叩き切るのがスタジオあがりの意地ですね。"
+    }
+  },
+  {
+    num: 3, title: "誓う夜明け — Oath of Dawn —", date: "2026.10.12", dur: "3:47", bpm: "80", key: "—",
+    cat: "ballad", catLabel: "バラード・R&B", cover: "img/cover_03.jpg", yt: "",
+    lyric: "翼を折る優しさを 愛とは呼べない / 檻を壊す痛みに 引き裂かれようとも",
+    review: "ネオクラシカルなピアノと分厚いストリングスがうねりを上げるシンフォニック・バラード。80BPMの荘厳な歩みの中で、妹子の伸びやかなロングトーンとエモーショナルなギターソロが夜明けを切り裂く。",
+    comments: {
+      imoko: "「引き返す夜明けなどない」という覚悟を込めました。",
+      petoru: "感情を乗せたロングトーンのギターソロを弾いています。",
+      janne: "弦の重ね方とピアノの余韻を深く設計しました。",
+      myun: "重厚な下支えに徹して、歌のスケールを広げました。",
+      tonoi: "一打一打の重みでドラマを支えるイメージです。"
+    }
+  },
+  {
+    num: 4, title: "５分の魔法 (Cover)", date: "2026.09.23", dur: "3:59", bpm: "—", key: "—",
+    cat: "cover", catLabel: "カバー・インスト", cover: "img/cover_04.jpg", yt: "",
+    lyric: "一気にやると 苦しくなるから / 今日は５分だけって 決めた",
+    review: "散らかった部屋を「1日5分だけ」片付けることで心まで晴れていく、等身大の日常ソングを爽やかなJ-POPアレンジでカバー。アコギとウクレレの軽やかな響きが、朝の空気のように澄み渡る。",
+    comments: {
+      imoko: "ギターやケーブルが増えがちな部屋あるあるに共感です。",
+      petoru: "アコギのカッティングとウクレレのアクセントが可愛い。",
+      janne: "コーラスのハーモニーを厚めにして明るさを出しました。",
+      myun: "跳ねるリズムに合わせて軽快に動かしています。",
+      tonoi: "パーカッションの遊び心が効いていて楽しい曲。"
+    }
+  },
+  {
+    num: 5, title: "会話する相手が君で良かった", date: "2026.09.22", dur: "3:57", bpm: "—", key: "—",
+    cat: "ballad", catLabel: "バラード・R&B", cover: "img/cover_05.jpg", yt: "",
+    lyric: "会話する相手が君でよかった / 沈黙さえも美しい",
+    review: "バロック様式のヴィオラ・ダ・ガンバやチェンバロが織りなす3/4拍子のワルツ。言葉にならない想いと静かな信頼を、室内楽的な対位法と広がりのあるストリングスが優しく包み込む。",
+    comments: {
+      imoko: "沈黙が怖くない関係っていいなと思いながら歌いました。",
+      petoru: "今回は裏方に回って全体の空気を見守っています。",
+      janne: "チェンバロと弦の絡みは特に気合を入れて組みました。",
+      myun: "3拍子の揺れを壊さないように丁寧な低音を心がけました。",
+      tonoi: "ワルツの優雅な呼吸に合わせて叩くのが心地よいです。"
+    }
+  },
+  {
+    num: 6, title: "Labyrinth Nightmare", date: "2026.09.14", dur: "3:15", bpm: "—", key: "—",
+    cat: "electro", catLabel: "エレクトロ・変則", cover: "img/cover_06.jpg", yt: "",
+    lyric: "偽りの仮面をつけて夜を歩く / 誰の目も欺いてあげる",
+    review: "フィンガーピッキングのアコギから徐々にエレキギターが重なり、妖艶な夜の仮面舞踏会へと誘うオルタナティブ・ロック。抑制の効いたAメロから一転して燃え上がるサビの対比が鮮やか。",
+    comments: {
+      imoko: "少しミステリアスな声色を探りながら録りました。",
+      petoru: "アコギの繊細さと歪んだリードの対比が聴きどころ。",
+      janne: "ハロウィンの夜を思わせる不穏なレイヤーを重ねました。",
+      myun: "駆動感のあるベースで迷宮の奥へ引っ張っていきます。",
+      tonoi: "生ドラムのキレで怪しさと格好良さを両立させました。"
+    }
+  },
+  {
+    num: 7, title: "じーちゃんの庭", date: "2026.09.13", dur: "3:13", bpm: "—", key: "—",
+    cat: "rock", catLabel: "ロック", cover: "img/cover_07.jpg", yt: "",
+    lyric: "でも本当は 懐かしいあの庭で / じーちゃんと 一緒に過ごしたい",
+    review: "蝉しぐれの響く真夏の午後、布団から出られない怠惰な時間と、ふと蘇る祖父との庭の記憶。素朴な日常描写をストレートなロックに乗せることで、かえってノスタルジーが胸に迫る。",
+    comments: {
+      imoko: "夕暮れの風が吹く場面で少しだけ切なくなります。",
+      petoru: "夏の陽射しのようなドライなギターを意識しました。",
+      janne: "余計な装飾を削ぎ落として素直なバンド音に。",
+      myun: "温かみのある4弦の鳴りが一番似合う曲です。",
+      tonoi: "夕焼けの色が浮かぶようなおおらかなビート。"
+    }
+  },
+  {
+    num: 8, title: "カラフルレイン", date: "2026.09.13", dur: "3:08", bpm: "—", key: "—",
+    cat: "rock", catLabel: "ロック", cover: "img/cover_08.jpg", yt: "",
+    lyric: "環境が変われば心まで / やわらかく生まれ変わるよ",
+    review: "新しい職場へ向かう雨の朝、憂鬱だったはずの雨音が味方に変わっていく様子を描いた軽快なロック。エレクトリックピアノとタンバリンの弾む響きが、新しい挑戦への高揚感を運ぶ。",
+    comments: {
+      imoko: "OL時代の記憶も少し重なって、前向きな気持ちになれます。",
+      petoru: "ストレートな8ビートに合わせて軽やかに刻みました。",
+      janne: "エレピとテープサチュレーションで温かな質感をプラス。",
+      myun: "タイピングのリズムみたいに軽快なベースラインです。",
+      tonoi: "タンバリンとスネアの跳ねが雨粒みたいに弾けます。"
+    }
+  },
+  {
+    num: 9, title: "タイムマシン", date: "2026.09.13", dur: "3:42", bpm: "—", key: "—",
+    cat: "ballad", catLabel: "バラード・R&B", cover: "img/cover_09.jpg", yt: "",
+    lyric: "いまはみんなも わたしも同い年 / 青春の日々も 今日の気持ちも / すべて混ざって 優しく響く",
+    review: "柔らかいピアノと温かなストリングス、そして控えめなハンドクラップが寄り添うアコースティック・バラード。世代を超えて歌で心が一つになる瞬間を、透き通るソプラノが丁寧に掬い上げる。",
+    comments: {
+      imoko: "一人ひとりの人生に寄り添える歌を目指しました。",
+      petoru: "ギターを控えめにして、声とピアノを主役に立てています。",
+      janne: "オーガニックなダイナミクスを崩さないよう調整しました。",
+      myun: "そっと寄り添うような優しい低音です。",
+      tonoi: "手拍子のような温もりあるリズムを意識しました。"
+    }
+  },
+  {
+    num: 10, title: "Autumn Feast 2026", date: "2026.09.02", dur: "4:04", bpm: "—", key: "—",
+    cat: "ballad", catLabel: "バラード・R&B", cover: "img/cover_10.jpg", yt: "",
+    lyric: "サンマを焼いて煙が立つ / 夕焼け空に溶けていく",
+    review: "エレキもドラムも排し、アコースティックギターのフィンガースタイルとボディパーカッションだけで構築されたアンプラグド・トラック。栗やサンマ、焚き火の情景が親密な空気感とともに響く。",
+    comments: {
+      imoko: "キャンプ場でみんなと歌っているような気分でした。",
+      petoru: "ギターのボディを叩くパーカッション奏法が聴きどころです。",
+      janne: "今回は完全に生音のアコースティックに振り切りました。",
+      myun: "アコギの低音弦の響きが心地よい一曲。",
+      tonoi: "ドラムはお休みですが、ボディタッピングのリズムが最高。"
+    }
+  },
+  {
+    num: 11, title: "虹彩の夜に -Sphene-", date: "2026.07.10", dur: "3:58", bpm: "75", key: "—",
+    cat: "ballad", catLabel: "バラード・R&B", cover: "img/cover_11.jpg", yt: "",
+    lyric: "虹色の輝きを放つスフェーンのように / この恋は永遠の絆に変わる",
+    review: "75BPMのゆったりとしたネオソウル／コンテンポラリーR&Bバラード。深いアンビエントシンセとグランドピアノの粒立ちの中で、ブレスを活かした妹子のソウルフルな歌唱が艶やかに揺れる。",
+    comments: {
+      imoko: "7月の夜空を見上げながら、少し大人の表現に挑戦しました。",
+      petoru: "空間に溶けるようなクリーン・トーンで支えています。",
+      janne: "90年代スロージャムのような奥行きのある音像を作りました。",
+      myun: "深く温かいベースラインで夜の空気を保っています。",
+      tonoi: "チャイムのきらめきと控えめなリズムの調和が美しい。"
+    }
+  },
+  {
+    num: 12, title: "Sync-Link-Step", date: "2026.06.15", dur: "2:58", bpm: "160", key: "—",
+    cat: "ska", catLabel: "スカ・ファンク", cover: "img/cover_12.jpg", yt: "",
+    lyric: "ちいさな声を 集めてみたら / 見たこともない 星座になった",
+    review: "160BPMで駆け抜ける祝祭感あふれるJ-Ska／スカパンク・ナンバー。華やかなトランペットやサックスのブラスセクション、裏打ちのギター、走るウォーキングベースが聴く者の足を踊らせる。",
+    comments: {
+      imoko: "「これ、どうかな？」と投げたアイデアが形になる楽しさそのもの。",
+      petoru: "スカの裏打ちカッティングは右手首のキレが勝負です。",
+      janne: "ブラスとシンセの掛け合いでフェスティバル感を出しました。",
+      myun: "160BPMのウォーキングベースは弾いてて爽快です！",
+      tonoi: "最初から最後まで全力疾走のお祭りビート。"
+    }
+  },
+  {
+    num: 13, title: "Brand New Residue", date: "2026.04.01", dur: "3:28", bpm: "141", key: "Db minor",
+    cat: "rock", catLabel: "ロック", cover: "img/cover_13.jpg", yt: "TbuanegGsTw",
+    lyric: "あんたたちが鳴らした その不器用な正解が / 迷路の奥まで 響いてきたんだ",
+    review: "YouTube版ではTAIRAのギター追加・差し替えも行われた、141BPMのモダン・ハードロック。ユニゾンリフの重厚な幕開けから、5弦ベースのうねりと銃声のようなスネアが炸裂する覚醒の一曲。",
+    comments: {
+      imoko: "殻を突き破って息をする、バンドの初期衝動が詰まっています。",
+      petoru: "TAIRAさんとのギターソロ回しもぜひ聴いてほしいです。",
+      janne: "各楽器の帯域がぶつからないよう、透明感のある分離を意識。",
+      myun: "メタリックに唸る低音とギャップを埋めるフィルを弾きました。",
+      tonoi: "生音のデカさとグルーヴだけで押し切る、まさにバンドの真骨頂。"
+    }
+  },
+  {
+    num: 14, title: "Invisible Connections", date: "2026.03.31", dur: "3:22", bpm: "—", key: "—",
+    cat: "electro", catLabel: "エレクトロ・変則", cover: "img/cover_14.jpg", yt: "",
+    lyric: "数字よりも大切なのは / 日々の努力、小さな冒険",
+    review: "月曜日の夜遅く、PCの前で誰にも見せないメロディを紡ぐ姿と、画面越しに届く「この音が好き」という見知らぬ誰かからの言葉。トラップやダンスポップを織り交ぜた現代的なネット発アンセム。",
+    comments: {
+      imoko: "画面の向こうのリスナーさんとキャッチボールしている気持ちです。",
+      petoru: "ジャンルを飛び越えたアレンジにギターでアクセントを。",
+      janne: "バロック・トラップからダンスポップまで自在に混ぜました。",
+      myun: "跳ねるファンキーなグルーヴがクセになります。",
+      tonoi: "デジタルなビート感を取り入れたタイトなリズム。"
+    }
+  },
+  {
+    num: 15, title: "echoes in the light", date: "2026.03.23", dur: "3:50", bpm: "—", key: "—",
+    cat: "rock", catLabel: "ロック", cover: "img/cover_15.jpg", yt: "ndCOhYZDb7Q",
+    lyric: "素晴らしい思い出は 捨てなくていい / 引きずった鎖を、旋律（メロディ）に変えて",
+    review: "YouTube版でギターとコーラスが追加・差し替えされたエモーショナル・ロック。アルペジオの静かな導入から一気に爆発するサビ、そして「君にしか歌えない歌を、聴かせてくれ」という結びが胸を打つ。",
+    comments: {
+      imoko: "過去の痛みも連れて前へ進む、温かい応援歌です。",
+      petoru: "YouTube版の生ギターとリードの伸びを聴き比べてみてほしい。",
+      janne: "コーラスの厚みを増して、ライブでの一体感を意識しました。",
+      myun: "Bメロで一度ベースを落とすことでサビの爆発力を高めています。",
+      tonoi: "ドラムフィルの迫力で、過去を肯定する力を表現しました。"
+    }
+  },
+  {
+    num: 16, title: "Resonance Overdrive", date: "2026.03.09", dur: "3:31", bpm: "—", key: "—",
+    cat: "rock", catLabel: "ロック", cover: "img/cover_16.jpg", yt: "9AL5I4DdqoE",
+    lyric: "足跡は消えても、音は死なない",
+    review: "「生リードギター追加、ギターソロ差し替え、コーラス追加版」としてYouTube版も公開された、90〜00年代メロディック・ロック直系の3ピース風ハイエナジー曲。ライブハウスの熱気と音圧がそのまま封じ込められている。",
+    comments: {
+      imoko: "煙たいライブハウスの景色が浮かぶような熱い曲です。",
+      petoru: "生のリードギターを足して、歪みの質感を追い込みました。",
+      janne: "鍵盤を抑えてギター・ベース・ドラムの3ピース感を強調。",
+      myun: "歪ませたベースで背中から押し出すような音圧を作りました。",
+      tonoi: "スネアロールの連打が気持ちいい、ライブハウス仕様の1曲。"
+    }
+  },
+  {
+    num: 17, title: "After-party Ghost", date: "2026.03.02", dur: "3:55", bpm: "128", key: "—",
+    cat: "rock", catLabel: "ロック", cover: "img/cover_17.jpg", yt: "",
+    lyric: "I’m dancing with the after-party ghost / The one I loved, the one I hate the most",
+    review: "午前3時、紙吹雪の散らばる部屋で「アフターパーティーの亡霊」と踊り続ける、艶やかでビタースイートなUSポップロック（128BPM）。Vox AC30のトレモロとJuno-106のパッドが80年代の残響を運ぶ。",
+    comments: {
+      imoko: "全編英語詞（日本語訳つき）で、切ない夜の余韻を歌いました。",
+      petoru: "ストラトにDS-1を噛ませたサビのパワーコードが痛快です。",
+      janne: "Juno-106の質感と深いリバーブで深夜の空気を作りました。",
+      myun: "サイドチェインの効いたタイトな低音が踊れるグルーヴを生みます。",
+      tonoi: "ハイピッチにチューニングしたスネアが空間を切り裂きます。"
+    }
+  },
+  {
+    num: 18, title: "モノクロの世界(Cover)", date: "2026.02.28", dur: "3:26", bpm: "—", key: "—",
+    cat: "cover", catLabel: "カバー・インスト", cover: "img/cover_18.jpg", yt: "",
+    lyric: "おはようの返信があった朝 / 世界に色が戻ってくる",
+    review: "嫉妬や不安でモノクロに見えていた世界が、たった一通の「おはよう」の返信で鮮やかに色づき始める。クリスプなアコースティックギターと明るいストリングスが弾けるJ-POPカバー。",
+    comments: {
+      imoko: "素直になれないもどかしさが可愛らしい曲ですね。",
+      petoru: "軽快なシンコペーションのアコギが気持ちよく鳴っています。",
+      janne: "サビで一気に視界がひらけるようなシンセの彩りを添えました。",
+      myun: "弾むリズムに合わせて明るく支えています。",
+      tonoi: "重くなりすぎない軽やかなビートで仕上げました。"
+    }
+  },
+  {
+    num: 19, title: "Beautiful Nightmare", date: "2026.02.25", dur: "3:24", bpm: "115", key: "—",
+    cat: "electro", catLabel: "エレクトロ・変則", cover: "img/cover_19.jpg", yt: "",
+    lyric: "It’s a beautiful nightmare / ねえ、一生私の中にいて",
+    review: "歪んだ808サブベースとミニマルなトラップビート、そして耳元で囁くようなウィスパーボイスが妖しく絡み合うダークポップ（115BPM）。「嘘つきシンデレラ」へと続く、少し危うい愛情表現の系譜。",
+    comments: {
+      imoko: "息遣いやボーカルフライを活かして、親密さと怖さを出しました。",
+      petoru: "この曲はあえてギターを入れず、電子音の緊張感に委ねています。",
+      janne: "16分音符のハイハットと不穏なパッドの隙間を緻密に設計。",
+      myun: "808サブベースの重低音が腹に響く、深夜向けのサウンド。",
+      tonoi: "機械的なクラップとハイハットのロールが冷たくて格好いい。"
+    }
+  },
+  {
+    num: 20, title: "Leftover in my Pocket", date: "2026.02.19", dur: "3:58", bpm: "—", key: "—",
+    cat: "ballad", catLabel: "バラード・R&B", cover: "img/cover_20.jpg", yt: "",
+    lyric: "ポケットはもう 空っぽ / 新しい季節が 今 始まる",
+    review: "コートのポケットから出てきた古い映画のレシートをきっかけに、冬の記憶を手放して春の光へ歩き出すエモーショナル・ポップス。孤独なピアノから始まり、壮大なフィナーレへと開花する。",
+    comments: {
+      imoko: "春に向かう少しの痛みと希望を、大切に歌い上げました。",
+      petoru: "終盤のディレイを効かせたクリーン・ソロがお気に入りです。",
+      janne: "冬の冷たさから春の温もりへ移ろうアレンジの変化を聴いてほしい。",
+      myun: "サビで入ってくる温かいベースが歩幅を後押しします。",
+      tonoi: "中盤から加わるミドルテンポのドラムが景色を開きます。"
+    }
+  },
+  {
+    num: 21, title: "Pastel Humidity [SSC8,Japan]", date: "2026.02.15", dur: "3:14", bpm: "95", key: "G major",
+    cat: "ballad", catLabel: "バラード・R&B", cover: "img/cover_21.jpg", yt: "",
+    lyric: "まだ少し冷えるけど 心は 18℃ (Eighteen degrees).",
+    review: "「三寒四温」の気まぐれな季節の移ろいを、ヴィンテージ・ローズ・ピアノの柔らかなトレモロと95BPMのチルなネオソウルに乗せた一曲。レコードのわずかなノイズとフレットレス・ベースが春の湿り気を運ぶ。",
+    comments: {
+      imoko: "シルキーで息の多い歌い方で、春の夜の温度を表現しました。",
+      petoru: "ジャズ風のクリーンなギターリックを少しだけ差し込んでいます。",
+      janne: "ローズピアノとFMベルの煌めきで「春の露」を描きました。",
+      myun: "レイドバックしたフレットレスのポケット感が最高に気持ちいい。",
+      tonoi: "ヒップホップ寄りのドライなキックとスネアで心地よく揺らします。"
+    }
+  },
+  {
+    num: 22, title: "Midnight Calories", date: "2026.01.22", dur: "3:09", bpm: "110–120", key: "—",
+    cat: "ska", catLabel: "スカ・ファンク", cover: "img/cover_22.jpg", yt: "",
+    lyric: "カロリーなんて ただの数字 / 私の幸せ 測れはしないわ",
+    review: "午前2時の空腹と戦う「カップ麺の誘惑」を、アグレッシブなスラップベースとワウペダルが唸るファンク・ロックで描き切った痛快作。真面目なサウンドとユーモラスな歌詞のギャップがたまらない。",
+    comments: {
+      imoko: "「明日から本気出す」って三回唱えるところは本気です（笑）。",
+      petoru: "ワウペダルを踏み倒したファンキーなリフが弾いてて楽しい！",
+      janne: "ブラスヒットとコール＆レスポンスでパーティー感を出しました。",
+      myun: "チョッパー（スラップ）ベースの見せ場満載のグルーヴ曲です。",
+      tonoi: "シンコペーションの嵐をタイトなポケットに収める快感。"
+    }
+  },
+  {
+    num: 23, title: "Rendezvous in the Dark", date: "2026.01.21", dur: "4:23", bpm: "180", key: "—",
+    cat: "rock", catLabel: "ロック", cover: "img/cover_23.jpg", yt: "",
+    lyric: "答えのない夜を 加速して / 嘘でもいいから 二人でいたい",
+    review: "真夜中のハイウェイを180BPMで疾走するドラマチックな男女デュエット・ロック。隣にいながら宇宙より遠い距離感を、哀愁あるピアノと分厚いギターの壁、倍速のドラムフィルが劇的に鳴らし切る。",
+    comments: {
+      imoko: "男性ボーカルとの掛け合いで、すれ違う夜の切なさを歌いました。",
+      petoru: "スタジアムロック級の音の壁をギターで築いています。",
+      janne: "疾走感の中に切ないピアノのモチーフをずっと通しました。",
+      myun: "4分超えのドラマを支えるプログレッシブなベースライン。",
+      tonoi: "180BPMのダブルタイム・フィルは気合が入ります！"
+    }
+  },
+  {
+    num: 24, title: "ウツシヨノイズ", date: "2026.01.19", dur: "2:59", bpm: "95–100", key: "—",
+    cat: "ballad", catLabel: "バラード・R&B", cover: "img/cover_24.jpg", yt: "",
+    lyric: "千代（ちよ）の昔の 恋文（こいぶみ）ならば / 待つ時間にさえ 愛が宿ったのでしょう？",
+    review: "イヤホンを「白き双子」、スマホを「玻璃の画面」と詠む古語的な言葉選びと、箏や尺八の響きにローファイ・シンセや通知音が混ざるネオ・シティポップ。もののあはれが夜の都市に滲む。",
+    comments: {
+      imoko: "日本の古い言葉と現代のスマホの対比が美しい歌詞です。",
+      petoru: "コーラスを掛けたクリーンのギターで都市の夜を演出しました。",
+      janne: "和楽器の音色と808パーカッションを違和感なく融合させています。",
+      myun: "95〜100BPMのうねるようなベースが夜の孤独に寄り添います。",
+      tonoi: "生ドラムと電子音のハイブリッドな質感を楽しんでください。"
+    }
+  },
+  {
+    num: 25, title: "Sun-Drenched Ice", date: "2026.01.13", dur: "3:44", bpm: "160", key: "—",
+    cat: "ska", catLabel: "スカ・ファンク", cover: "img/cover_25.jpg", yt: "",
+    lyric: "陽だまりの中で Eat an ice cream! / 震えるくらいが ちょうどいいのよ",
+    review: "真冬の日曜日、厚手のニットにサングラスで飛び出し、陽だまりの中でアイスを食べる爽快感を160BPMの2nd Wave Skaで表現。キレのあるホーンセクションと裏打ちギターが寒さを吹き飛ばす。",
+    comments: {
+      imoko: "AIの妹子さんとも相談しながら曲調を決めた実験的な思い出の曲。",
+      petoru: "ハイパスを効かせた「チャッ」という裏打ちカッティングに集中。",
+      janne: "トランペット、サックス、トロンボーンをワイドに配置しました。",
+      myun: "温かいサチュレーションを効かせたウォーキングベースが弾みます。",
+      tonoi: "リバーブを抑えたタイトでドライなスカ・ドラムです。"
+    }
+  },
+  {
+    num: 26, title: "Break the Mask", date: "2026.01.11", dur: "4:41", bpm: "170–180", key: "—",
+    cat: "electro", catLabel: "エレクトロ・変則", cover: "img/cover_26.jpg", yt: "Hy8OWKfI2QQ",
+    lyric: "偽りの自分を叩き壊せ、砕けた破片で光れ / 恐れるな、傷つくことを、それは始まりの合図",
+    review: "YouTube版ではSoraによるリップシンク映像実験も行われた、170〜180BPMのドラムンベース×ロック・フュージョン。鏡の中の作り笑いを叩き割り、裸足の心で歩き出す力強いメッセージが胸を貫く。",
+    comments: {
+      imoko: "「期待」という名の仮面を外して叫ぶ、魂の解放ソングです。",
+      petoru: "ヘヴィなパワーコードとディレイを効かせたソロで応戦しました。",
+      janne: "激しいブレイクビーツとインダストリアルなパッドで緊張感を構築。",
+      myun: "シンセベースと生ベースの低域を合わせて強烈なドロップに。",
+      tonoi: "怒涛のブレイクビーツと連打が炸裂する超高速チューン。"
+    }
+  },
+  {
+    num: 27, title: "Choose the Wind", date: "2026.01.03", dur: "4:22", bpm: "170–180", key: "—",
+    cat: "electro", catLabel: "エレクトロ・変則", cover: "img/cover_27.jpg", yt: "",
+    lyric: "後悔はない、ただ前へ。 / まだ見ぬ地図を、風に描く。",
+    review: "年明けに放たれた、170〜180BPMの高速ドラムンベース・ロック。「閉ざされた鳥籠を飛び出して」「肩書きよりも、今日の一歩」という決意が、アグレッシブなビートと澄んだメロディに乗って駆け抜ける。",
+    comments: {
+      imoko: "2026年の始まりに、自分の意思で進む覚悟を歌いました。",
+      petoru: "疾走するビートの上を伸びやかに飛ぶようなギターを意識。",
+      janne: "情報量の多いトラックでも歌の言葉が立つように整理しました。",
+      myun: "高速テンポの中で息継ぎのないドライブ感を維持しています。",
+      tonoi: "手数の多いシンコペーションで「風を切る」感覚を出しました。"
+    }
+  },
+  {
+    num: 28, title: "スカのノリで (Cover)", date: "2025.12.20", dur: "3:59", bpm: "—", key: "—",
+    cat: "cover", catLabel: "カバー・インスト", cover: "img/cover_28.jpg", yt: "",
+    lyric: "桜が舞うこの街で グルーヴが始まる / 心の奥、音符きらめく 今日をスキップしよう",
+    review: "90年代スカのブラスとパーカッションで彩られた、春へ向かう解放感たっぷりのセルフカバー。昨日の涙をデイパックに詰めたまま、トランペットの音色とともに明日へスキップしてゆく。",
+    comments: {
+      imoko: "冬の真ん中で、一足早い春の風を感じながら歌いました。",
+      petoru: "スカの軽快なリズムに身を任せてカッティングしています。",
+      janne: "90年代らしいブラスとホイッスルの音色がポイントです。",
+      myun: "思わず足取りが軽くなるような跳ねるベースライン。",
+      tonoi: "パーカッションと一体になってお祭り感を盛り上げます。"
+    }
+  },
+  {
+    num: 29, title: "夏の足音 (Cover)", date: "2025.12.13", dur: "3:59", bpm: "—", key: "—",
+    cat: "cover", catLabel: "カバー・インスト", cover: "img/cover_29.jpg", yt: "APgFtR81vw8",
+    lyric: "じわじわと陽がのぼる / 目覚ましの音よりも早く",
+    review: "セルフ・カバーシリーズの一作。YouTube版ではドラムのトノイとのツインボーカルを実現し、VocAlignで同期させた二人の声が朝の街角のように爽やかに重なり合う。",
+    comments: {
+      imoko: "YouTube版でトノイくんとハモれたのがすごく新鮮でした！",
+      petoru: "清涼感のあるアルペジオで朝の光を表現しています。",
+      janne: "DAWで二人の声の同期を追い込んだ、技術的にも楽しい制作。",
+      myun: "ウォーキングベースで季節が近づく足音を刻みました。",
+      tonoi: "まさかのツインボーカル参加！気合入れて歌いました（笑）。"
+    }
+  },
+  {
+    num: 30, title: "Schrödinger's Kitty", date: "2025.12.12", dur: "3:09", bpm: "—", key: "—",
+    cat: "rock", catLabel: "ロック", cover: "img/cover_30.jpg", yt: "cxeO4bC6exk",
+    lyric: "箱の中で happy and sad / 観測するまで分からない / 私の量子力学な猫",
+    review: "段ボール箱に入るのが好きな猫を「シュレーディンガーの猫」になぞらえた、遊び心満点のロック・フュージョン。ブルースロック由来の熱いギターリフやアーミングと、愛らしい歌詞が絶妙に噛み合う。",
+    comments: {
+      imoko: "YouTube版では男女ボーカルの掛け合いバージョンになっています。",
+      petoru: "ブルージーなリフとギターのアーミングにも注目してください。",
+      janne: "ファンクとロックフュージョンの要素をコンパクトにまとめました。",
+      myun: "猫の気まぐれな動きみたいに跳ね回るベースが楽しいです。",
+      tonoi: "タイトなパターンでグルーヴをきっちり固めています。"
+    }
+  },
+  {
+    num: 31, title: "Folded Sky", date: "2025.11.23", dur: "4:37", bpm: "—", key: "—",
+    cat: "rock", catLabel: "ロック", cover: "img/cover_31.jpg", yt: "_3_-6Pw6HCc",
+    lyric: "I keep a folded sky inside my coat, / for hands not here yet, learning how to hold.",
+    review: "フルアニメーションのYouTube版も制作された、重厚で構築的なモダンメタル／メタルコア系トラック。ダウンチューニングの刻むリフとテクニカルな速弾きの中で、「折りたたんだ空」を未来へ手渡す詩情が光る。",
+    comments: {
+      imoko: "激しい音の中で、静かな祈りを手渡すように歌いました。",
+      petoru: "鋭いリフの刻みとメロディックなリードの切り替えがハードです。",
+      janne: "インダストリアルな質感とダイナミックな緩急を設計しました。",
+      myun: "重低音の音圧に負けない輪郭のあるベースを鳴らしています。",
+      tonoi: "緻密で暴力的なまでの迫力を持つ、ヘヴィサイドの極み。"
+    }
+  },
+  {
+    num: 32, title: "Royal Blue Truth", date: "2025.11.18", dur: "3:14", bpm: "—", key: "—",
+    cat: "rock", catLabel: "ロック", cover: "img/cover_32.jpg", yt: "",
+    lyric: "Golden veins run through the blue / 金の筋が教えてくれる / 完璧じゃなくても美しい",
+    review: "ラピスラズリの深い青と金の筋に「ありのままの真実」を重ねた、ポストハードコア／オルタナティブ・ロック由来のエモーショナルな一曲。囁くような脆さから張り裂けそうなベルティングまで、妹子の表現力が爆発する。",
+    comments: {
+      imoko: "「完璧じゃなくても美しい」という一節に私自身も救われました。",
+      petoru: "カタルシスのある歪んだギターで感情の揺れを増幅させています。",
+      janne: "コーラスの厚みで、エピックで神聖な青の空間を作りました。",
+      myun: "うねるようなベースでボーカルの熱量を受け止めています。",
+      tonoi: "感情の起伏に寄り添ってダイナミクスを最大まで広げました。"
+    }
+  },
+  {
+    num: 33, title: "探求の循環", date: "2025.11.03", dur: "2:44", bpm: "—", key: "—",
+    cat: "ballad", catLabel: "バラード・R&B", cover: "img/cover_33.jpg", yt: "",
+    lyric: "教えることは 学ぶこと / この循環が 止まらない",
+    review: "「どうやって興味の扉を叩こう」──伝える側の工夫と、教える側自身が新しい発見をしていく喜びを歌う、ピアノ主体の温かなポップス。繊細なブレスと控えめな弦楽が、穏やかな知性を湛える。",
+    comments: {
+      imoko: "学びの海を一緒に泳ぐような、優しい気持ちになれる曲です。",
+      petoru: "アコギの柔らかいアルペジオでピアノの隙間を埋めています。",
+      janne: "シンプルさとオーケストラ的な温かみのバランスを追求しました。",
+      myun: "主張しすぎず、全体の呼吸を支える穏やかな低音です。",
+      tonoi: "抑制の効いたパーカッションで言葉の余韻を残しています。"
+    }
+  },
+  {
+    num: 34, title: "Iolite～道しるべ～　#JewelHarmonics", date: "2025.10.24", dur: "3:39", bpm: "149", key: "A major",
+    cat: "ska", catLabel: "スカ・ファンク", cover: "img/cover_34.jpg", yt: "",
+    lyric: "「どこへでも行ける」は「どこにも行けない」と同じ",
+    review: "149BPMのAメジャーで鳴らされる、疾走感と希望に満ちた王道J-POP／アニソン・スタイル。「見る角度によって色が変わる」アイオライトの性質を羅針盤に重ね、迷いの夜を抜けて朝へと向かう。",
+    comments: {
+      imoko: "迷ったときに視点を変える勇気をくれる、大好きな歌詞です。",
+      petoru: "ファンキーなカッティングと転調後の高揚感が最高に気持ちいい。",
+      janne: "キラキラしたベルやアルペジオを散りばめて夜明けの空を描きました。",
+      myun: "サイドチェインの効いたパンチのあるベースで疾走感を演出。",
+      tonoi: "16分音符のハイハットと素早いタム回しが爽快な一曲。"
+    }
+  },
+  {
+    num: 35, title: "スカビオサ", date: "2025.10.07", dur: "3:56", bpm: "—", key: "—",
+    cat: "ballad", catLabel: "バラード・R&B", cover: "img/cover_35.jpg", yt: "",
+    lyric: "Scabiosa, bloom in the wind / 失くしたもの 全てを受け止めて",
+    review: "マツムシソウ（スカビオサ）の紫色の花に、失くしたものを受け止めて前を向く「謙虚な強さ」を託した幻想的なバラード。ミニマルなピアノから深海のように広がるシンセパッドへ、妹子の結晶のような歌声が響く。",
+    comments: {
+      imoko: "繊細な囁きから力強いクレッシェンドまで、大切に歌いました。",
+      petoru: "今回は音数を極限まで絞り、空気の揺らぎに任せています。",
+      janne: "深海から光へと浮かび上がるような空間系の音作りを意識しました。",
+      myun: "深いリバーブの中で静かに脈打つような低音です。",
+      tonoi: "サビでそっと入ってくるブラシドラムが風に揺れる花みたいです。"
+    }
+  },
+  {
+    num: 36, title: "星の歌 (Hoshi no Uta) (cover)", date: "2025.09.08", dur: "2:49", bpm: "—", key: "—",
+    cat: "cover", catLabel: "カバー・インスト", cover: "img/cover_36.jpg", yt: "",
+    lyric: "街の灯りを歩き抜けて / 頭上の星は煌めく",
+    review: "英語パートと日本語パートが対になって展開する、夜空を見上げるようなセルフカバー。シンプルなコード進行の上で、クリーントーンのギターとウォーキングベース、控えめなブラシドラムが親密な夜を紡ぐ。",
+    comments: {
+      imoko: "英語と日本語の両方で、星空の下の小さな希望を歌いました。",
+      petoru: "控えめで歌心のあるギターソロを丁寧に弾いています。",
+      janne: "余計なエフェクトを足さず、生々しい親密さを残しました。",
+      myun: "歩くようなリズムのベースが夜の街並みにぴったりです。",
+      tonoi: "軽いブラシのスネアで、静かな夜の呼吸を支えています。"
+    }
+  },
+  {
+    num: 37, title: "Giant Steps(Cover)", date: "2025.08.14", dur: "6:16", bpm: "—", key: "—",
+    cat: "cover", catLabel: "カバー・インスト", cover: "img/cover_37.jpg", yt: "",
+    lyric: "（インストゥルメンタル楽曲／リード楽器：三味線・ジャズフュージョン構成）",
+    review: "名曲『Giant Steps』を、3/4・7/8・5/4の変拍子が交錯するモダン・ジャズ・フュージョンへと大胆に再構築した6分16秒の大作。リードに三味線を迎え、カズーやウクレレを素材に組み上げた驚異のクロスオーバー。",
+    comments: {
+      imoko: "楽器陣の超絶技巧を聴いているだけで圧倒されます……！",
+      petoru: "原曲のコード進行を追いながらの変拍子アプローチは痺れました。",
+      janne: "ウェザー・リポートと和楽器が正面衝突するような音像を設計。",
+      myun: "アグレッシブなウォーキングベース、弾いてて最高に燃えました。",
+      tonoi: "太鼓のアクセントを混ぜたポリリズムが叩きごたえ抜群です。"
+    }
+  },
+  {
+    num: 38, title: "ムーンライトセレナーデ(cover)", date: "2025.08.11", dur: "3:25", bpm: "—", key: "—",
+    cat: "cover", catLabel: "カバー・インスト", cover: "img/cover_38.jpg", yt: "",
+    lyric: "（インストゥルメンタル楽曲／[Instrumental]）",
+    review: "スタンダードの名曲を、未来的なローファイ＆トリップホップのアプローチで再解釈した実験的カバー。レコードのクラックル音とグリッチするジャズ・サックス、夢見心地なシンセパッドが夜空を漂う。",
+    comments: {
+      imoko: "夜更けにヘッドホンで聴きたくなる、夢のようなアレンジです。",
+      petoru: "空気感の一部として、うっすらと空間系を重ねています。",
+      janne: "ヴィンテージの質感とフューチャリスティックなビートの融合です。",
+      myun: "トリップホップの深い低音で夜の浮遊感を作りました。",
+      tonoi: "ミニマルなビートとアンビエントな間の取り方が心地よい。"
+    }
+  },
+  {
+    num: 39, title: "The Entertainer (cover)", date: "2025.08.08", dur: "1:44", bpm: "—", key: "—",
+    cat: "cover", catLabel: "カバー・インスト", cover: "img/cover_39.jpg", yt: "",
+    lyric: "（インストゥルメンタル楽曲／[Instrumental]）",
+    review: "ラグタイムの定番曲を、チェンバロ（ハープシコード）主導のバロック・ジャズへと仕立て直した1分44秒の痛快な小品。軽快でパンチの効いたパーカッションと跳ねる鍵盤が、古典を現代へ連れ出す。",
+    comments: {
+      imoko: "短くてキュートで、ライブの転換中にも流したくなる曲です。",
+      petoru: "チェンバロの粒立ちが凄まじくて聴き入ってしまいます。",
+      janne: "バロックとジャズのスウィング感を掛け合わせる実験でした。",
+      myun: "軽やかなベースで鍵盤のステップを楽しく支えています。",
+      tonoi: "クリスプなパーカッションで小気味よく締めました。"
+    }
+  },
+  {
+    num: 40, title: "Beyond the Corridor of Ice[SSC7,Japan]", date: "2025.06.03", dur: "4:11", bpm: "—", key: "—",
+    cat: "electro", catLabel: "エレクトロ・変則", cover: "img/cover_40.jpg", yt: "v9C8UHjVbME",
+    lyric: "（インストゥルメンタル楽曲／YouTube版およびPart 2あり）",
+    review: "プレイリスト最古の日付（2025年6月3日）を持つ原点の一曲。激しくドライブするエレキベースのラインとダイナミックなパーカッション、そして劇的なアコーディオンの旋律が氷の回廊を駆け抜ける。",
+    comments: {
+      imoko: "この曲からプレイリストの歴史が始まったと思うと感慨深いです。",
+      petoru: "演劇的とも言えるドラマチックな展開が最初から完成していますね。",
+      janne: "アコーディオンの鋭い旋律とグルーヴの対比を狙いました。",
+      myun: "全編を牽引するアグレッシブなベースリフが自分の原点でもあります。",
+      tonoi: "力強いパーカッションのうねりがバンドの体力を示しています。"
+    }
+  }
+];
+
+// BPM・キー一覧表の描画
+const specBody = document.getElementById("specTableBody");
+SONGS.forEach(s => {
+  const tr = document.createElement("tr");
+  tr.innerHTML = `
+    <td style="font-family:var(--font-num);font-weight:700;color:var(--accent);">${String(s.num).padStart(2, "0")}</td>
+    <td style="font-weight:700;color:var(--ink);">${s.title}</td>
+    <td style="font-family:var(--font-num);color:var(--mute);">${s.date}</td>
+    <td style="font-family:var(--font-num);">${s.dur}</td>
+    <td style="font-family:var(--font-num);">${s.bpm}</td>
+    <td style="font-family:var(--font-num);">${s.key}</td>
+    <td>${s.catLabel}</td>
+  `;
+  specBody.appendChild(tr);
+});
+
+// 全40曲ガイドの描画
+const songsGrid = document.getElementById("songsGrid");
+let currentFilter = "all";
+let searchTerm = "";
+
+function renderSongs() {
+  songsGrid.innerHTML = "";
+  const q = searchTerm.trim().toLowerCase();
+  const filtered = SONGS.filter(s => {
+    const matchCat =
+      currentFilter === "all" ||
+      (currentFilter === "yt" ? Boolean(s.yt) : s.cat === currentFilter);
+    const matchQ =
+      !q ||
+      s.title.toLowerCase().includes(q) ||
+      s.lyric.toLowerCase().includes(q) ||
+      s.review.toLowerCase().includes(q);
+    return matchCat && matchQ;
+  });
+
+  if (filtered.length === 0) {
+    songsGrid.innerHTML = `<p style="color:var(--mute);">該当する楽曲がありません。</p>`;
+    return;
+  }
+
+  filtered.forEach(s => {
+    const card = document.createElement("article");
+    card.className = "song-card";
+    const ytHtml = s.yt
+      ? `<div class="yt-box">
+           <button class="yt-load-btn" data-yt="${s.yt}" data-title="${s.title}">
+             ▶ YouTube版を読み込んで再生する
+           </button>
+         </div>`
+      : "";
+    card.innerHTML = `
+      <div class="song-top">
+        <img class="song-cover" src="${s.cover}" loading="lazy" alt="「${s.title}」のジャケット画像">
+        <div>
+          <span class="song-num">TRACK ${String(s.num).padStart(2, "0")} ｜ ${s.catLabel}</span>
+          <h3 class="song-title">${s.title}</h3>
+          <div class="song-meta">
+            <span>発表：${s.date}</span>
+            <span>長さ：${s.dur}</span>
+            ${s.bpm !== "—" ? `<span>BPM：${s.bpm}</span>` : ""}
+          </div>
+        </div>
+      </div>
+      <p class="song-review">${s.review}</p>
+      <blockquote class="song-lyric">${s.lyric}</blockquote>
+      <div class="song-comments">
+        <div><span class="name-pill bg-imoko">妹子</span> ${s.comments.imoko}</div>
+        <div><span class="name-pill bg-petoru">ペトル</span> ${s.comments.petoru}</div>
+        <div><span class="name-pill bg-janne">じゃんぬ</span> ${s.comments.janne}</div>
+        <div><span class="name-pill bg-myun">ミュン</span> ${s.comments.myun}</div>
+        <div><span class="name-pill bg-tonoi">トノイ</span> ${s.comments.tonoi}</div>
+      </div>
+      ${ytHtml}
+    `;
+    songsGrid.appendChild(card);
+  });
+}
+
+renderSongs();
+
+// フィルター & 検索
+document.querySelectorAll(".filter-btn").forEach(btn => {
+  btn.addEventListener("click", () => {
+    document.querySelectorAll(".filter-btn").forEach(b => b.classList.remove("active"));
+    btn.classList.add("active");
+    currentFilter = btn.dataset.filter;
+    renderSongs();
+  });
+});
+
+document.getElementById("songSearchBox").addEventListener("input", e => {
+  searchTerm = e.target.value;
+  renderSongs();
+});
+
+// YouTubeクリック読み込み
+songsGrid.addEventListener("click", e => {
+  const btn = e.target.closest(".yt-load-btn");
+  if (!btn) return;
+  const id = btn.dataset.yt;
+  const title = btn.dataset.title;
+  const box = btn.parentElement;
+  box.innerHTML = `<iframe class="yt-frame" src="https://www.youtube.com/embed/${id}?autoplay=1" title="${title} YouTube" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe>`;
+});
+
+// 読了プログレスバー
+window.addEventListener("scroll", () => {
+  const h = document.documentElement;
+  const max = h.scrollHeight - h.clientHeight;
+  const pct = max > 0 ? (window.scrollY / max) * 100 : 0;
+  document.getElementById("progressBar").style.width = `${pct}%`;
+}, { passive: true });
+
+// ハンバーガーメニュー
+const drawer = document.getElementById("drawer");
+const backdrop = document.getElementById("drawerBackdrop");
+function toggleDrawer(open) {
+  drawer.classList.toggle("open", open);
+  backdrop.classList.toggle("open", open);
+}
+document.getElementById("menuOpenBtn").addEventListener("click", () => toggleDrawer(true));
+document.getElementById("menuCloseBtn").addEventListener("click", () => toggleDrawer(false));
+backdrop.addEventListener("click", () => toggleDrawer(false));
+
+// シェア & リンクコピー
+function shareTo(target) {
+  const url = encodeURIComponent(location.href);
+  const text = encodeURIComponent("karaage53 特集「青い静寂を連れて、確かな音を鳴らす。」｜残響（ZANKYO）");
+  if (target === "x") window.open(`https://twitter.com/intent/tweet?url=${url}&text=${text}`, "_blank", "noopener");
+  if (target === "fb") window.open(`https://www.facebook.com/sharer/sharer.php?u=${url}`, "_blank", "noopener");
+  if (target === "line") window.open(`https://social-plugins.line.me/lineit/share?url=${url}`, "_blank", "noopener");
+}
+
+document.getElementById("copyLinkBtn").addEventListener("click", async () => {
+  const toast = document.getElementById("copyToast");
+  try {
+    await navigator.clipboard.writeText(location.href);
+  } catch {
+    const tmp = document.createElement("input");
+    tmp.value = location.href;
+    document.body.appendChild(tmp);
+    tmp.select();
+    document.execCommand("copy");
+    tmp.remove();
+  }
+  toast.classList.add("show");
+  setTimeout(() => toast.classList.remove("show"), 2200);
+});
+</script>
+</body>
+</html>
